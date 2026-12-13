@@ -1,0 +1,6 @@
+Selbsttest: 650 Prüfungen, 0 Fehler
+n=20 fertig
+n=30 fertig
+n=40 fertig
+GESAMT: 1070 Prüfungen, 0 Fehler (dichte: Selbsttest und Zeilenprüfung gegen DP, Meet-in-the-middle bzw. Löserstatus)
+Laufzeit 60.7 s

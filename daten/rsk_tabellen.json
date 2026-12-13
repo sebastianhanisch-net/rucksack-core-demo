@@ -1,0 +1,4980 @@
+{
+ "dichte": [
+  {
+   "n": 20,
+   "satz": "schwer für dieses B&B bei d ≤ 1,25, leicht ab d ≥ 1,50",
+   "zeilen": [
+    {
+     "R": 33554432,
+     "abbruch": 0.0,
+     "d": 0.8,
+     "exakt": 0,
+     "k_mit": 0,
+     "k_ohne": 20,
+     "m": 20,
+     "median": 110831.5,
+     "median_mit": null,
+     "median_ohne": 110831.5,
+     "p10": 54282.4,
+     "p90": 173554.1,
+     "schwer": true
+    },
+    {
+     "R": 1048576,
+     "abbruch": 0.0,
+     "d": 1.0,
+     "exakt": 3,
+     "k_mit": 3,
+     "k_ohne": 17,
+     "m": 20,
+     "median": 59569.5,
+     "median_mit": 6361.0,
+     "median_ohne": 64291.0,
+     "p10": 23546.5,
+     "p90": 114668.0,
+     "schwer": true
+    },
+    {
+     "R": 65536,
+     "abbruch": 0.0,
+     "d": 1.25,
+     "exakt": 19,
+     "k_mit": 19,
+     "k_ohne": 1,
+     "m": 20,
+     "median": 12780.5,
+     "median_mit": 9055.0,
+     "median_ohne": 46990.0,
+     "p10": 2327.9,
+     "p90": 45132.4,
+     "schwer": true
+    },
+    {
+     "R": 10321,
+     "abbruch": 0.0,
+     "d": 1.5,
+     "exakt": 20,
+     "k_mit": 20,
+     "k_ohne": 0,
+     "m": 20,
+     "median": 1152.5,
+     "median_mit": 1152.5,
+     "median_ohne": null,
+     "p10": 276.7,
+     "p90": 6031.7,
+     "schwer": false
+    },
+    {
+     "R": 1024,
+     "abbruch": 0.0,
+     "d": 2.0,
+     "exakt": 20,
+     "k_mit": 20,
+     "k_ohne": 0,
+     "m": 20,
+     "median": 77.5,
+     "median_mit": 77.5,
+     "median_ohne": null,
+     "p10": 1.0,
+     "p90": 526.5,
+     "schwer": false
+    },
+    {
+     "R": 101,
+     "abbruch": 0.0,
+     "d": 3.0,
+     "exakt": 20,
+     "k_mit": 20,
+     "k_ohne": 0,
+     "m": 20,
+     "median": 27.0,
+     "median_mit": 27.0,
+     "median_ohne": null,
+     "p10": 1.0,
+     "p90": 103.2,
+     "schwer": false
+    },
+    {
+     "R": 32,
+     "abbruch": 0.0,
+     "d": 4.0,
+     "exakt": 20,
+     "k_mit": 20,
+     "k_ohne": 0,
+     "m": 20,
+     "median": 1.0,
+     "median_mit": 1.0,
+     "median_ohne": null,
+     "p10": 1.0,
+     "p90": 33.0,
+     "schwer": false
+    }
+   ]
+  },
+  {
+   "n": 30,
+   "satz": "schwer für dieses B&B bei d ≤ 1,50, leicht ab d ≥ 2,00",
+   "zeilen": [
+    {
+     "R": 194368031998,
+     "abbruch": 1.0,
+     "d": 0.8,
+     "exakt": 0,
+     "k_mit": 0,
+     "k_ohne": 20,
+     "m": 20,
+     "median": 1000001.0,
+     "median_mit": null,
+     "median_ohne": 1000001.0,
+     "p10": 1000001.0,
+     "p90": 1000001.0,
+     "schwer": true
+    },
+    {
+     "R": 1073741824,
+     "abbruch": 1.0,
+     "d": 1.0,
+     "exakt": 3,
+     "k_mit": 3,
+     "k_ohne": 17,
+     "m": 20,
+     "median": 1000001.0,
+     "median_mit": 1000001.0,
+     "median_ohne": 1000001.0,
+     "p10": 1000001.0,
+     "p90": 1000001.0,
+     "schwer": true
+    },
+    {
+     "R": 16777216,
+     "abbruch": 0.85,
+     "d": 1.25,
+     "exakt": 20,
+     "k_mit": 20,
+     "k_ohne": 0,
+     "m": 20,
+     "median": 1000001.0,
+     "median_mit": 1000001.0,
+     "median_ohne": null,
+     "p10": 870909.6,
+     "p90": 1000001.0,
+     "schwer": true
+    },
+    {
+     "R": 1048576,
+     "abbruch": 0.0,
+     "d": 1.5,
+     "exakt": 20,
+     "k_mit": 20,
+     "k_ohne": 0,
+     "m": 20,
+     "median": 137702.0,
+     "median_mit": 137702.0,
+     "median_ohne": null,
+     "p10": 34375.4,
+     "p90": 438627.9,
+     "schwer": true
+    },
+    {
+     "R": 32768,
+     "abbruch": 0.0,
+     "d": 2.0,
+     "exakt": 20,
+     "k_mit": 20,
+     "k_ohne": 0,
+     "m": 20,
+     "median": 3016.0,
+     "median_mit": 3016.0,
+     "median_ohne": null,
+     "p10": 967.1,
+     "p90": 12581.4,
+     "schwer": false
+    },
+    {
+     "R": 1024,
+     "abbruch": 0.0,
+     "d": 3.0,
+     "exakt": 20,
+     "k_mit": 20,
+     "k_ohne": 0,
+     "m": 20,
+     "median": 212.0,
+     "median_mit": 212.0,
+     "median_ohne": null,
+     "p10": 32.5,
+     "p90": 1108.5,
+     "schwer": false
+    },
+    {
+     "R": 181,
+     "abbruch": 0.0,
+     "d": 4.0,
+     "exakt": 20,
+     "k_mit": 20,
+     "k_ohne": 0,
+     "m": 20,
+     "median": 68.0,
+     "median_mit": 68.0,
+     "median_ohne": null,
+     "p10": 1.0,
+     "p90": 170.7,
+     "schwer": false
+    }
+   ]
+  },
+  {
+   "n": 40,
+   "satz": "schwer für dieses B&B bei d ≤ 2,00, leicht ab d ≥ 3,00",
+   "zeilen": [
+    {
+     "R": 1125899906842624,
+     "abbruch": 1.0,
+     "d": 0.8,
+     "exakt": 0,
+     "k_mit": 0,
+     "k_ohne": 20,
+     "m": 20,
+     "median": 1000001.0,
+     "median_mit": null,
+     "median_ohne": 1000001.0,
+     "p10": 1000001.0,
+     "p90": 1000001.0,
+     "schwer": true
+    },
+    {
+     "R": 1099511627776,
+     "abbruch": 1.0,
+     "d": 1.0,
+     "exakt": 1,
+     "k_mit": 1,
+     "k_ohne": 19,
+     "m": 20,
+     "median": 1000001.0,
+     "median_mit": 1000001.0,
+     "median_ohne": 1000001.0,
+     "p10": 1000001.0,
+     "p90": 1000001.0,
+     "schwer": true
+    },
+    {
+     "R": 4294967296,
+     "abbruch": 1.0,
+     "d": 1.25,
+     "exakt": 20,
+     "k_mit": 20,
+     "k_ohne": 0,
+     "m": 20,
+     "median": 1000001.0,
+     "median_mit": 1000001.0,
+     "median_ohne": null,
+     "p10": 1000001.0,
+     "p90": 1000001.0,
+     "schwer": true
+    },
+    {
+     "R": 106528681,
+     "abbruch": 0.95,
+     "d": 1.5,
+     "exakt": 20,
+     "k_mit": 20,
+     "k_ohne": 0,
+     "m": 20,
+     "median": 1000001.0,
+     "median_mit": 1000001.0,
+     "median_ohne": null,
+     "p10": 1000001.0,
+     "p90": 1000001.0,
+     "schwer": true
+    },
+    {
+     "R": 1048576,
+     "abbruch": 0.0,
+     "d": 2.0,
+     "exakt": 20,
+     "k_mit": 20,
+     "k_ohne": 0,
+     "m": 20,
+     "median": 63732.5,
+     "median_mit": 63732.5,
+     "median_ohne": null,
+     "p10": 10917.1,
+     "p90": 272020.7,
+     "schwer": true
+    },
+    {
+     "R": 10321,
+     "abbruch": 0.0,
+     "d": 3.0,
+     "exakt": 20,
+     "k_mit": 20,
+     "k_ohne": 0,
+     "m": 20,
+     "median": 1078.0,
+     "median_mit": 1078.0,
+     "median_ohne": null,
+     "p10": 283.2,
+     "p90": 3227.4,
+     "schwer": false
+    },
+    {
+     "R": 1024,
+     "abbruch": 0.0,
+     "d": 4.0,
+     "exakt": 20,
+     "k_mit": 20,
+     "k_ohne": 0,
+     "m": 20,
+     "median": 267.0,
+     "median_mit": 267.0,
+     "median_ohne": null,
+     "p10": 1.0,
+     "p90": 585.9,
+     "schwer": false
+    }
+   ]
+  }
+ ],
+ "highs": [
+  {
+   "klasse": "unkorreliert",
+   "m": 10,
+   "max": 1,
+   "median": 1.0,
+   "n": 60,
+   "nicht_optimal": 0,
+   "p10": 1.0,
+   "p90": 1.0,
+   "sekunden_median": 0.00865
+  },
+  {
+   "klasse": "unkorreliert",
+   "m": 10,
+   "max": 1,
+   "median": 1.0,
+   "n": 100,
+   "nicht_optimal": 0,
+   "p10": 1.0,
+   "p90": 1.0,
+   "sekunden_median": 0.0248
+  },
+  {
+   "klasse": "stark",
+   "m": 10,
+   "max": 107,
+   "median": 1.0,
+   "n": 60,
+   "nicht_optimal": 0,
+   "p10": 1.0,
+   "p90": 90.8,
+   "sekunden_median": 0.03575
+  },
+  {
+   "klasse": "stark",
+   "m": 10,
+   "max": 1,
+   "median": 1.0,
+   "n": 100,
+   "nicht_optimal": 0,
+   "p10": 1.0,
+   "p90": 1.0,
+   "sekunden_median": 0.0206
+  },
+  {
+   "klasse": "invers_stark",
+   "m": 10,
+   "max": 35521,
+   "median": 9203.0,
+   "n": 60,
+   "nicht_optimal": 1,
+   "p10": 19.0,
+   "p90": 22206.4,
+   "sekunden_median": 1.2344
+  },
+  {
+   "klasse": "invers_stark",
+   "m": 10,
+   "max": 40606,
+   "median": 6353.0,
+   "n": 100,
+   "nicht_optimal": 4,
+   "p10": 1.0,
+   "p90": 35789.2,
+   "sekunden_median": 1.2949
+  }
+ ],
+ "jeroslow_highs": [
+  {
+   "infeasible": 5,
+   "knoten_max": 0,
+   "knoten_min": 0,
+   "laeufe": 5,
+   "n": 9,
+   "presolve": "an"
+  },
+  {
+   "infeasible": 5,
+   "knoten_max": 1,
+   "knoten_min": 1,
+   "laeufe": 5,
+   "n": 9,
+   "presolve": "aus"
+  },
+  {
+   "infeasible": 5,
+   "knoten_max": 0,
+   "knoten_min": 0,
+   "laeufe": 5,
+   "n": 15,
+   "presolve": "an"
+  },
+  {
+   "infeasible": 5,
+   "knoten_max": 1,
+   "knoten_min": 1,
+   "laeufe": 5,
+   "n": 15,
+   "presolve": "aus"
+  },
+  {
+   "infeasible": 5,
+   "knoten_max": 0,
+   "knoten_min": 0,
+   "laeufe": 5,
+   "n": 21,
+   "presolve": "an"
+  },
+  {
+   "infeasible": 5,
+   "knoten_max": 1,
+   "knoten_min": 1,
+   "laeufe": 5,
+   "n": 21,
+   "presolve": "aus"
+  },
+  {
+   "infeasible": 5,
+   "knoten_max": 0,
+   "knoten_min": 0,
+   "laeufe": 5,
+   "n": 27,
+   "presolve": "an"
+  },
+  {
+   "infeasible": 5,
+   "knoten_max": 1,
+   "knoten_min": 1,
+   "laeufe": 5,
+   "n": 27,
+   "presolve": "aus"
+  },
+  {
+   "infeasible": 5,
+   "knoten_max": 0,
+   "knoten_min": 0,
+   "laeufe": 5,
+   "n": 41,
+   "presolve": "an"
+  },
+  {
+   "infeasible": 5,
+   "knoten_max": 1,
+   "knoten_min": 1,
+   "laeufe": 5,
+   "n": 41,
+   "presolve": "aus"
+  }
+ ],
+ "kapazitaet_fest": [
+  {
+   "abgebrochen": 9,
+   "fallend": 36,
+   "gleich": 2,
+   "klasse": "stark",
+   "lokale_max": 35,
+   "max": 1000001,
+   "max_f": 51.0,
+   "median": 7239.0,
+   "min": 70,
+   "min_f": 11.5,
+   "schritte": 181,
+   "steigend": 142,
+   "summe_w": 24393
+  },
+  {
+   "abgebrochen": 0,
+   "fallend": 73,
+   "gleich": 4,
+   "klasse": "unkorreliert",
+   "lokale_max": 55,
+   "max": 552,
+   "max_f": 39.0,
+   "median": 124.0,
+   "min": 1,
+   "min_f": 76.5,
+   "schritte": 181,
+   "steigend": 103,
+   "summe_w": 26068
+  },
+  {
+   "abgebrochen": 0,
+   "fallend": 118,
+   "gleich": 0,
+   "klasse": "invers_stark",
+   "lokale_max": 46,
+   "max": 84758,
+   "max_f": 47.5,
+   "median": 1032.0,
+   "min": 26,
+   "min_f": 39.0,
+   "schritte": 181,
+   "steigend": 62,
+   "summe_w": 28276
+  }
+ ],
+ "kapazitaet_median": [
+  {
+   "abbruch": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "f": [
+    10,
+    20,
+    30,
+    40,
+    50,
+    60,
+    70,
+    80,
+    90
+   ],
+   "kennung": "flach",
+   "klasse": "unkorreliert",
+   "median": [
+    162.5,
+    203.0,
+    184.5,
+    204.5,
+    180.0,
+    168.0,
+    142.5,
+    136.0,
+    125.5
+   ],
+   "n": 60,
+   "text": "**Flach:** die Mediane liegen innerhalb des Rauschbands (Faktor 5); kein Effekt der Kapazität nachweisbar."
+  },
+  {
+   "abbruch": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "f": [
+    10,
+    20,
+    30,
+    40,
+    50,
+    60,
+    70,
+    80,
+    90
+   ],
+   "kennung": "flach",
+   "klasse": "unkorreliert",
+   "median": [
+    308.5,
+    353.5,
+    471.0,
+    416.5,
+    329.5,
+    322.0,
+    298.0,
+    256.0,
+    206.5
+   ],
+   "n": 100,
+   "text": "**Flach:** die Mediane liegen innerhalb des Rauschbands (Faktor 5); kein Effekt der Kapazität nachweisbar."
+  },
+  {
+   "abbruch": [
+    0.0,
+    0.025,
+    0.075,
+    0.125,
+    0.125,
+    0.225,
+    0.15,
+    0.1,
+    0.0
+   ],
+   "f": [
+    10,
+    20,
+    30,
+    40,
+    50,
+    60,
+    70,
+    80,
+    90
+   ],
+   "kennung": "nicht_monoton",
+   "klasse": "stark",
+   "median": [
+    3013.0,
+    15479.0,
+    16924.0,
+    36413.5,
+    33853.0,
+    131807.0,
+    49249.0,
+    15720.0,
+    43126.5
+   ],
+   "n": 60,
+   "text": "**Nicht monoton:** der Median steigt um den Faktor 43,7 bis zum Maximum und fällt danach um den Faktor 8,4."
+  },
+  {
+   "abbruch": [
+    0.1,
+    0.4,
+    0.375,
+    0.6,
+    0.575,
+    0.525,
+    0.575,
+    0.6,
+    0.525
+   ],
+   "f": [
+    10,
+    20,
+    30,
+    40,
+    50,
+    60,
+    70,
+    80,
+    90
+   ],
+   "kennung": "steigt",
+   "klasse": "stark",
+   "median": [
+    17638.0,
+    583677.0,
+    424154.5,
+    1000001.0,
+    1000001.0,
+    1000001.0,
+    1000001.0,
+    1000001.0,
+    1000001.0
+   ],
+   "n": 100,
+   "text": "**Steigt:** Anstieg um den Faktor 33,1, danach kein Abfall über dem Rauschband."
+  },
+  {
+   "abbruch": [
+    0.0,
+    0.0,
+    0.075,
+    0.1,
+    0.025,
+    0.05,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "f": [
+    10,
+    20,
+    30,
+    40,
+    50,
+    60,
+    70,
+    80,
+    90
+   ],
+   "kennung": "nicht_monoton",
+   "klasse": "invers_stark",
+   "median": [
+    6987.0,
+    15078.5,
+    13793.5,
+    36869.0,
+    15109.0,
+    5100.0,
+    4083.5,
+    1700.0,
+    332.0
+   ],
+   "n": 60,
+   "text": "**Nicht monoton:** der Median steigt um den Faktor 5,3 bis zum Maximum und fällt danach um den Faktor 111,1."
+  },
+  {
+   "abbruch": [
+    0.1,
+    0.525,
+    0.425,
+    0.375,
+    0.35,
+    0.3,
+    0.175,
+    0.025,
+    0.0
+   ],
+   "f": [
+    10,
+    20,
+    30,
+    40,
+    50,
+    60,
+    70,
+    80,
+    90
+   ],
+   "kennung": "zensiert",
+   "klasse": "invers_stark",
+   "median": [
+    49732.0,
+    1000001.0,
+    569342.0,
+    275150.0,
+    52800.5,
+    152774.5,
+    29247.0,
+    6789.0,
+    1096.0
+   ],
+   "n": 100,
+   "text": "**Zensiert:** die Zählung endet an der ersten Stufe, bei der mindestens die Hälfte der Instanzen abgebrochen ist, und davor liegen zu wenige Stufen; keine Aussage über den Verlauf (spätere Stufen können gemessen sein)."
+  }
+ ],
+ "kern": [
+  {
+   "E": [
+    "offen",
+    0.490007,
+    0.44381,
+    0.533873,
+    0.0
+   ],
+   "R": 1000,
+   "S": [
+    "nichts",
+    0.693035,
+    0.602295,
+    0.754728,
+    0.233333
+   ],
+   "S_orig": "nichts",
+   "S_replik": "offen",
+   "ende_ueber_voll": 0,
+   "gesamt": "spart bei Neuberechnung nicht verlässlich, inkrementell offen",
+   "kern_m_max": 31,
+   "kern_m_median": 7.0,
+   "klasse": "unkorreliert",
+   "m": 30,
+   "n": 50,
+   "orakel_median": 0.028312,
+   "suche_ueber_voll": 7
+  },
+  {
+   "E": [
+    "offen",
+    0.481152,
+    0.149501,
+    0.505222,
+    0.0
+   ],
+   "R": 1000,
+   "S": [
+    "nichts",
+    0.663494,
+    0.207966,
+    0.716891,
+    0.266667
+   ],
+   "S_orig": "nichts",
+   "S_replik": "nichts",
+   "ende_ueber_voll": 0,
+   "gesamt": "spart bei Neuberechnung nicht verlässlich, inkrementell offen",
+   "kern_m_max": 69,
+   "kern_m_median": 7.0,
+   "klasse": "unkorreliert",
+   "m": 30,
+   "n": 100,
+   "orakel_median": 0.007587,
+   "suche_ueber_voll": 8
+  },
+  {
+   "E": [
+    "spart",
+    0.146874,
+    0.14067,
+    0.312033,
+    0.0
+   ],
+   "R": 1000,
+   "S": [
+    "spart",
+    0.200176,
+    0.191391,
+    0.428704,
+    0.066667
+   ],
+   "S_orig": "spart",
+   "S_replik": "offen",
+   "ende_ueber_voll": 0,
+   "gesamt": "spart",
+   "kern_m_max": 123,
+   "kern_m_median": 15.0,
+   "klasse": "unkorreliert",
+   "m": 30,
+   "n": 200,
+   "orakel_median": 0.007572,
+   "suche_ueber_voll": 2
+  },
+  {
+   "E": [
+    "spart",
+    0.035505,
+    0.033332,
+    0.134517,
+    0.0
+   ],
+   "R": 1000,
+   "S": [
+    "spart",
+    0.048066,
+    0.044707,
+    0.182027,
+    0.033333
+   ],
+   "S_orig": "offen",
+   "S_replik": "spart",
+   "ende_ueber_voll": 0,
+   "gesamt": "spart",
+   "kern_m_max": 181,
+   "kern_m_median": 19.0,
+   "klasse": "unkorreliert",
+   "m": 30,
+   "n": 400,
+   "orakel_median": 0.002891,
+   "suche_ueber_voll": 1
+  },
+  {
+   "E": [
+    "spart",
+    0.149071,
+    0.136358,
+    0.306667,
+    0.0
+   ],
+   "R": 10000,
+   "S": [
+    "spart",
+    0.207362,
+    0.190403,
+    0.424604,
+    0.1
+   ],
+   "S_orig": "spart",
+   "S_replik": "offen",
+   "ende_ueber_voll": 0,
+   "gesamt": "spart",
+   "kern_m_max": 19,
+   "kern_m_median": 5.0,
+   "klasse": "unkorreliert",
+   "m": 30,
+   "n": 50,
+   "orakel_median": 0.010744,
+   "suche_ueber_voll": 3
+  },
+  {
+   "E": [
+    "spart",
+    0.14308,
+    0.043975,
+    0.152852,
+    0.0
+   ],
+   "R": 10000,
+   "S": [
+    "spart",
+    0.200527,
+    0.061802,
+    0.206949,
+    0.166667
+   ],
+   "S_orig": "offen",
+   "S_replik": "spart",
+   "ende_ueber_voll": 0,
+   "gesamt": "spart",
+   "kern_m_max": 31,
+   "kern_m_median": 7.0,
+   "klasse": "unkorreliert",
+   "m": 30,
+   "n": 100,
+   "orakel_median": 0.006811,
+   "suche_ueber_voll": 5
+  },
+  {
+   "E": [
+    "spart",
+    0.145757,
+    0.130305,
+    0.466584,
+    0.0
+   ],
+   "R": 10000,
+   "S": [
+    "offen",
+    0.203275,
+    0.175315,
+    0.647485,
+    0.133333
+   ],
+   "S_orig": "offen",
+   "S_replik": "offen",
+   "ende_ueber_voll": 0,
+   "gesamt": "offen",
+   "kern_m_max": 127,
+   "kern_m_median": 9.0,
+   "klasse": "unkorreliert",
+   "m": 30,
+   "n": 200,
+   "orakel_median": 0.002939,
+   "suche_ueber_voll": 4
+  },
+  {
+   "E": [
+    "spart",
+    0.036496,
+    0.031733,
+    0.081698,
+    0.0
+   ],
+   "R": 10000,
+   "S": [
+    "spart",
+    0.050117,
+    0.043074,
+    0.110104,
+    0.1
+   ],
+   "S_orig": "spart",
+   "S_replik": "spart",
+   "ende_ueber_voll": 0,
+   "gesamt": "spart",
+   "kern_m_max": 113,
+   "kern_m_median": 12.0,
+   "klasse": "unkorreliert",
+   "m": 30,
+   "n": 400,
+   "orakel_median": 0.001231,
+   "suche_ueber_voll": 3
+  },
+  {
+   "E": [
+    "nichts",
+    1.0,
+    1.0,
+    1.0,
+    0.0
+   ],
+   "R": 1000,
+   "S": [
+    "nichts",
+    1.75522,
+    1.734463,
+    1.779107,
+    0.866667
+   ],
+   "S_orig": "nichts",
+   "S_replik": "nichts",
+   "ende_ueber_voll": 0,
+   "gesamt": "spart nicht verlässlich, auch inkrementell nicht",
+   "kern_m_max": 49,
+   "kern_m_median": 14.0,
+   "klasse": "schwach",
+   "m": 30,
+   "n": 50,
+   "orakel_median": 0.108956,
+   "suche_ueber_voll": 26
+  },
+  {
+   "E": [
+    "nichts",
+    1.0,
+    1.0,
+    1.0,
+    0.0
+   ],
+   "R": 1000,
+   "S": [
+    "nichts",
+    1.705219,
+    1.670045,
+    1.729214,
+    0.633333
+   ],
+   "S_orig": "nichts",
+   "S_replik": "nichts",
+   "ende_ueber_voll": 0,
+   "gesamt": "spart nicht verlässlich, auch inkrementell nicht",
+   "kern_m_max": 94,
+   "kern_m_median": 11.0,
+   "klasse": "schwach",
+   "m": 30,
+   "n": 100,
+   "orakel_median": 0.017306,
+   "suche_ueber_voll": 19
+  },
+  {
+   "E": [
+    "nichts",
+    1.0,
+    0.772907,
+    1.0,
+    0.0
+   ],
+   "R": 1000,
+   "S": [
+    "nichts",
+    1.718417,
+    1.213743,
+    1.726318,
+    0.6
+   ],
+   "S_orig": "nichts",
+   "S_replik": "nichts",
+   "ende_ueber_voll": 0,
+   "gesamt": "spart nicht verlässlich, auch inkrementell nicht",
+   "kern_m_max": 175,
+   "kern_m_median": 19.0,
+   "klasse": "schwach",
+   "m": 30,
+   "n": 200,
+   "orakel_median": 0.01214,
+   "suche_ueber_voll": 18
+  },
+  {
+   "E": [
+    "offen",
+    0.526762,
+    0.140857,
+    0.772077,
+    0.0
+   ],
+   "R": 1000,
+   "S": [
+    "nichts",
+    0.708773,
+    0.187529,
+    1.22167,
+    0.4
+   ],
+   "S_orig": "nichts",
+   "S_replik": "nichts",
+   "ende_ueber_voll": 0,
+   "gesamt": "spart bei Neuberechnung nicht verlässlich, inkrementell offen",
+   "kern_m_max": 359,
+   "kern_m_median": 15.0,
+   "klasse": "schwach",
+   "m": 30,
+   "n": 400,
+   "orakel_median": 0.001826,
+   "suche_ueber_voll": 12
+  },
+  {
+   "E": [
+    "nichts",
+    1.0,
+    1.0,
+    1.0,
+    0.0
+   ],
+   "R": 10000,
+   "S": [
+    "nichts",
+    1.725042,
+    1.696587,
+    1.742729,
+    0.7
+   ],
+   "S_orig": "nichts",
+   "S_replik": "nichts",
+   "ende_ueber_voll": 0,
+   "gesamt": "spart nicht verlässlich, auch inkrementell nicht",
+   "kern_m_max": 47,
+   "kern_m_median": 17.0,
+   "klasse": "schwach",
+   "m": 30,
+   "n": 50,
+   "orakel_median": 0.150015,
+   "suche_ueber_voll": 21
+  },
+  {
+   "E": [
+    "nichts",
+    1.0,
+    1.0,
+    1.0,
+    0.0
+   ],
+   "R": 10000,
+   "S": [
+    "nichts",
+    1.730204,
+    1.699511,
+    1.748506,
+    0.7
+   ],
+   "S_orig": "nichts",
+   "S_replik": "nichts",
+   "ende_ueber_voll": 0,
+   "gesamt": "spart nicht verlässlich, auch inkrementell nicht",
+   "kern_m_max": 93,
+   "kern_m_median": 15.0,
+   "klasse": "schwach",
+   "m": 30,
+   "n": 100,
+   "orakel_median": 0.033099,
+   "suche_ueber_voll": 21
+  },
+  {
+   "E": [
+    "nichts",
+    1.0,
+    1.0,
+    1.0,
+    0.0
+   ],
+   "R": 10000,
+   "S": [
+    "nichts",
+    1.703124,
+    1.701562,
+    1.720458,
+    0.766667
+   ],
+   "S_orig": "nichts",
+   "S_replik": "nichts",
+   "ende_ueber_voll": 0,
+   "gesamt": "spart nicht verlässlich, auch inkrementell nicht",
+   "kern_m_max": 185,
+   "kern_m_median": 24.0,
+   "klasse": "schwach",
+   "m": 30,
+   "n": 200,
+   "orakel_median": 0.018083,
+   "suche_ueber_voll": 23
+  },
+  {
+   "E": [
+    "nichts",
+    1.0,
+    0.519479,
+    1.0,
+    0.0
+   ],
+   "R": 10000,
+   "S": [
+    "nichts",
+    1.674556,
+    0.699089,
+    1.694852,
+    0.533333
+   ],
+   "S_orig": "nichts",
+   "S_replik": "nichts",
+   "ende_ueber_voll": 0,
+   "gesamt": "spart nicht verlässlich, auch inkrementell nicht",
+   "kern_m_max": 395,
+   "kern_m_median": 19.0,
+   "klasse": "schwach",
+   "m": 30,
+   "n": 400,
+   "orakel_median": 0.00268,
+   "suche_ueber_voll": 16
+  },
+  {
+   "E": [
+    "offen",
+    0.460301,
+    0.446124,
+    0.708405,
+    0.0
+   ],
+   "R": 1000,
+   "S": [
+    "nichts",
+    0.663158,
+    0.642423,
+    1.112517,
+    0.4
+   ],
+   "S_orig": "nichts",
+   "S_replik": "nichts",
+   "ende_ueber_voll": 0,
+   "gesamt": "spart bei Neuberechnung nicht verlässlich, inkrementell offen",
+   "kern_m_max": 15,
+   "kern_m_median": 11.0,
+   "klasse": "stark",
+   "m": 30,
+   "n": 50,
+   "orakel_median": 0.062132,
+   "suche_ueber_voll": 12
+  },
+  {
+   "E": [
+    "offen",
+    0.927372,
+    0.437655,
+    0.934674,
+    0.0
+   ],
+   "R": 1000,
+   "S": [
+    "nichts",
+    1.539152,
+    0.622853,
+    1.568384,
+    0.566667
+   ],
+   "S_orig": "nichts",
+   "S_replik": "nichts",
+   "ende_ueber_voll": 0,
+   "gesamt": "spart bei Neuberechnung nicht verlässlich, inkrementell offen",
+   "kern_m_max": 19,
+   "kern_m_median": 14.0,
+   "klasse": "stark",
+   "m": 30,
+   "n": 100,
+   "orakel_median": 0.025768,
+   "suche_ueber_voll": 17
+  },
+  {
+   "E": [
+    "offen",
+    0.906317,
+    0.433352,
+    0.927469,
+    0.0
+   ],
+   "R": 1000,
+   "S": [
+    "nichts",
+    1.512064,
+    0.612508,
+    1.534356,
+    0.533333
+   ],
+   "S_orig": "nichts",
+   "S_replik": "nichts",
+   "ende_ueber_voll": 0,
+   "gesamt": "spart bei Neuberechnung nicht verlässlich, inkrementell offen",
+   "kern_m_max": 27,
+   "kern_m_median": 18.0,
+   "klasse": "stark",
+   "m": 30,
+   "n": 200,
+   "orakel_median": 0.010985,
+   "suche_ueber_voll": 16
+  },
+  {
+   "E": [
+    "offen",
+    0.920781,
+    0.436519,
+    0.923882,
+    0.0
+   ],
+   "R": 1000,
+   "S": [
+    "nichts",
+    1.521205,
+    0.615669,
+    1.530983,
+    0.566667
+   ],
+   "S_orig": "nichts",
+   "S_replik": "nichts",
+   "ende_ueber_voll": 0,
+   "gesamt": "spart bei Neuberechnung nicht verlässlich, inkrementell offen",
+   "kern_m_max": 37,
+   "kern_m_median": 23.0,
+   "klasse": "stark",
+   "m": 30,
+   "n": 400,
+   "orakel_median": 0.004641,
+   "suche_ueber_voll": 17
+  },
+  {
+   "E": [
+    "offen",
+    0.915832,
+    0.45997,
+    0.930316,
+    0.0
+   ],
+   "R": 10000,
+   "S": [
+    "nichts",
+    1.562591,
+    0.666664,
+    1.592569,
+    0.566667
+   ],
+   "S_orig": "nichts",
+   "S_replik": "nichts",
+   "ende_ueber_voll": 0,
+   "gesamt": "spart bei Neuberechnung nicht verlässlich, inkrementell offen",
+   "kern_m_max": 21,
+   "kern_m_median": 15.0,
+   "klasse": "stark",
+   "m": 30,
+   "n": 50,
+   "orakel_median": 0.10957,
+   "suche_ueber_voll": 17
+  },
+  {
+   "E": [
+    "offen",
+    0.685375,
+    0.449886,
+    0.917924,
+    0.0
+   ],
+   "R": 10000,
+   "S": [
+    "nichts",
+    1.090186,
+    0.635041,
+    1.560887,
+    0.5
+   ],
+   "S_orig": "nichts",
+   "S_replik": "nichts",
+   "ende_ueber_voll": 0,
+   "gesamt": "spart bei Neuberechnung nicht verlässlich, inkrementell offen",
+   "kern_m_max": 23,
+   "kern_m_median": 17.0,
+   "klasse": "stark",
+   "m": 30,
+   "n": 100,
+   "orakel_median": 0.035947,
+   "suche_ueber_voll": 15
+  },
+  {
+   "E": [
+    "offen",
+    0.68215,
+    0.433944,
+    0.933644,
+    0.0
+   ],
+   "R": 10000,
+   "S": [
+    "nichts",
+    1.077447,
+    0.617881,
+    1.543559,
+    0.5
+   ],
+   "S_orig": "nichts",
+   "S_replik": "nichts",
+   "ende_ueber_voll": 0,
+   "gesamt": "spart bei Neuberechnung nicht verlässlich, inkrementell offen",
+   "kern_m_max": 27,
+   "kern_m_median": 19.0,
+   "klasse": "stark",
+   "m": 30,
+   "n": 200,
+   "orakel_median": 0.013,
+   "suche_ueber_voll": 15
+  },
+  {
+   "E": [
+    "offen",
+    0.67291,
+    0.426987,
+    0.923317,
+    0.0
+   ],
+   "R": 10000,
+   "S": [
+    "nichts",
+    1.062247,
+    0.600617,
+    1.533743,
+    0.5
+   ],
+   "S_orig": "nichts",
+   "S_replik": "nichts",
+   "ende_ueber_voll": 0,
+   "gesamt": "spart bei Neuberechnung nicht verlässlich, inkrementell offen",
+   "kern_m_max": 35,
+   "kern_m_median": 24.0,
+   "klasse": "stark",
+   "m": 30,
+   "n": 400,
+   "orakel_median": 0.004851,
+   "suche_ueber_voll": 15
+  },
+  {
+   "E": [
+    "nichts",
+    0.66,
+    0.64,
+    0.66,
+    0.0
+   ],
+   "R": 1000,
+   "S": [
+    "nichts",
+    0.883044,
+    0.88112,
+    0.886673,
+    0.333333
+   ],
+   "S_orig": "nichts",
+   "S_replik": "nichts",
+   "ende_ueber_voll": 0,
+   "gesamt": "spart nicht verlässlich, auch inkrementell nicht",
+   "kern_m_max": 31,
+   "kern_m_median": 11.0,
+   "klasse": "invers_stark",
+   "m": 30,
+   "n": 50,
+   "orakel_median": 0.073594,
+   "suche_ueber_voll": 10
+  },
+  {
+   "E": [
+    "nichts",
+    0.64,
+    0.63,
+    0.96,
+    0.0
+   ],
+   "R": 1000,
+   "S": [
+    "nichts",
+    0.858756,
+    0.852235,
+    1.798297,
+    0.433333
+   ],
+   "S_orig": "nichts",
+   "S_replik": "nichts",
+   "ende_ueber_voll": 0,
+   "gesamt": "spart nicht verlässlich, auch inkrementell nicht",
+   "kern_m_max": 21,
+   "kern_m_median": 11.0,
+   "klasse": "invers_stark",
+   "m": 30,
+   "n": 100,
+   "orakel_median": 0.017838,
+   "suche_ueber_voll": 13
+  },
+  {
+   "E": [
+    "nichts",
+    0.955,
+    0.635,
+    0.9575,
+    0.0
+   ],
+   "R": 1000,
+   "S": [
+    "nichts",
+    1.794714,
+    0.842922,
+    1.797127,
+    0.533333
+   ],
+   "S_orig": "nichts",
+   "S_replik": "nichts",
+   "ende_ueber_voll": 0,
+   "gesamt": "spart nicht verlässlich, auch inkrementell nicht",
+   "kern_m_max": 27,
+   "kern_m_median": 17.0,
+   "klasse": "invers_stark",
+   "m": 30,
+   "n": 200,
+   "orakel_median": 0.009991,
+   "suche_ueber_voll": 16
+  },
+  {
+   "E": [
+    "nichts",
+    0.79875,
+    0.6375,
+    0.9575,
+    0.0
+   ],
+   "R": 1000,
+   "S": [
+    "nichts",
+    1.312366,
+    0.834034,
+    1.789593,
+    0.5
+   ],
+   "S_orig": "nichts",
+   "S_replik": "nichts",
+   "ende_ueber_voll": 0,
+   "gesamt": "spart nicht verlässlich, auch inkrementell nicht",
+   "kern_m_max": 37,
+   "kern_m_median": 25.0,
+   "klasse": "invers_stark",
+   "m": 30,
+   "n": 400,
+   "orakel_median": 0.005098,
+   "suche_ueber_voll": 15
+  },
+  {
+   "E": [
+    "nichts",
+    0.8,
+    0.64,
+    0.96,
+    0.0
+   ],
+   "R": 10000,
+   "S": [
+    "nichts",
+    1.328082,
+    0.877387,
+    1.82469,
+    0.5
+   ],
+   "S_orig": "nichts",
+   "S_replik": "nichts",
+   "ende_ueber_voll": 0,
+   "gesamt": "spart nicht verlässlich, auch inkrementell nicht",
+   "kern_m_max": 23,
+   "kern_m_median": 12.0,
+   "klasse": "invers_stark",
+   "m": 30,
+   "n": 50,
+   "orakel_median": 0.080554,
+   "suche_ueber_voll": 15
+  },
+  {
+   "E": [
+    "nichts",
+    0.65,
+    0.64,
+    0.96,
+    0.0
+   ],
+   "R": 10000,
+   "S": [
+    "nichts",
+    0.85896,
+    0.854443,
+    1.806246,
+    0.466667
+   ],
+   "S_orig": "nichts",
+   "S_replik": "nichts",
+   "ende_ueber_voll": 0,
+   "gesamt": "spart nicht verlässlich, auch inkrementell nicht",
+   "kern_m_max": 23,
+   "kern_m_median": 15.0,
+   "klasse": "invers_stark",
+   "m": 30,
+   "n": 100,
+   "orakel_median": 0.031705,
+   "suche_ueber_voll": 14
+  },
+  {
+   "E": [
+    "nichts",
+    0.955,
+    0.64,
+    0.96,
+    0.0
+   ],
+   "R": 10000,
+   "S": [
+    "nichts",
+    1.789472,
+    0.843952,
+    1.79814,
+    0.566667
+   ],
+   "S_orig": "nichts",
+   "S_replik": "nichts",
+   "ende_ueber_voll": 0,
+   "gesamt": "spart nicht verlässlich, auch inkrementell nicht",
+   "kern_m_max": 27,
+   "kern_m_median": 19.0,
+   "klasse": "invers_stark",
+   "m": 30,
+   "n": 200,
+   "orakel_median": 0.011685,
+   "suche_ueber_voll": 17
+  },
+  {
+   "E": [
+    "nichts",
+    0.79625,
+    0.6375,
+    0.9575,
+    0.0
+   ],
+   "R": 10000,
+   "S": [
+    "nichts",
+    1.3061,
+    0.837036,
+    1.789865,
+    0.5
+   ],
+   "S_orig": "nichts",
+   "S_replik": "nichts",
+   "ende_ueber_voll": 0,
+   "gesamt": "spart nicht verlässlich, auch inkrementell nicht",
+   "kern_m_max": 37,
+   "kern_m_median": 22.0,
+   "klasse": "invers_stark",
+   "m": 30,
+   "n": 400,
+   "orakel_median": 0.00404,
+   "suche_ueber_voll": 15
+  },
+  {
+   "E": [
+    "offen",
+    0.444503,
+    0.429337,
+    0.713845,
+    0.0
+   ],
+   "R": 1000,
+   "S": [
+    "nichts",
+    0.637514,
+    0.617069,
+    1.131041,
+    0.4
+   ],
+   "S_orig": "nichts",
+   "S_replik": "nichts",
+   "ende_ueber_voll": 0,
+   "gesamt": "spart bei Neuberechnung nicht verlässlich, inkrementell offen",
+   "kern_m_max": 33,
+   "kern_m_median": 15.0,
+   "klasse": "fast_stark",
+   "m": 30,
+   "n": 50,
+   "orakel_median": 0.10859,
+   "suche_ueber_voll": 12
+  },
+  {
+   "E": [
+    "offen",
+    0.908156,
+    0.435923,
+    0.923396,
+    0.0
+   ],
+   "R": 1000,
+   "S": [
+    "nichts",
+    1.533658,
+    0.63924,
+    1.543555,
+    0.566667
+   ],
+   "S_orig": "nichts",
+   "S_replik": "nichts",
+   "ende_ueber_voll": 0,
+   "gesamt": "spart bei Neuberechnung nicht verlässlich, inkrementell offen",
+   "kern_m_max": 33,
+   "kern_m_median": 20.0,
+   "klasse": "fast_stark",
+   "m": 30,
+   "n": 100,
+   "orakel_median": 0.054053,
+   "suche_ueber_voll": 17
+  },
+  {
+   "E": [
+    "spart",
+    0.433511,
+    0.430634,
+    0.446987,
+    0.0
+   ],
+   "R": 1000,
+   "S": [
+    "nichts",
+    0.62087,
+    0.607424,
+    0.630919,
+    0.333333
+   ],
+   "S_orig": "nichts",
+   "S_replik": "nichts",
+   "ende_ueber_voll": 0,
+   "gesamt": "spart nur inkrementell",
+   "kern_m_max": 53,
+   "kern_m_median": 24.0,
+   "klasse": "fast_stark",
+   "m": 30,
+   "n": 200,
+   "orakel_median": 0.019267,
+   "suche_ueber_voll": 10
+  },
+  {
+   "E": [
+    "spart",
+    0.428262,
+    0.131703,
+    0.431587,
+    0.0
+   ],
+   "R": 1000,
+   "S": [
+    "nichts",
+    0.606154,
+    0.179278,
+    0.610074,
+    0.3
+   ],
+   "S_orig": "offen",
+   "S_replik": "nichts",
+   "ende_ueber_voll": 0,
+   "gesamt": "spart nur inkrementell",
+   "kern_m_max": 63,
+   "kern_m_median": 35.0,
+   "klasse": "fast_stark",
+   "m": 30,
+   "n": 400,
+   "orakel_median": 0.010463,
+   "suche_ueber_voll": 9
+  },
+  {
+   "E": [
+    "offen",
+    0.451747,
+    0.440029,
+    0.910827,
+    0.0
+   ],
+   "R": 10000,
+   "S": [
+    "nichts",
+    0.654428,
+    0.626492,
+    1.571837,
+    0.4
+   ],
+   "S_orig": "nichts",
+   "S_replik": "nichts",
+   "ende_ueber_voll": 0,
+   "gesamt": "spart bei Neuberechnung nicht verlässlich, inkrementell offen",
+   "kern_m_max": 29,
+   "kern_m_median": 15.0,
+   "klasse": "fast_stark",
+   "m": 30,
+   "n": 50,
+   "orakel_median": 0.105727,
+   "suche_ueber_voll": 12
+  },
+  {
+   "E": [
+    "offen",
+    0.917066,
+    0.446139,
+    0.925643,
+    0.0
+   ],
+   "R": 10000,
+   "S": [
+    "nichts",
+    1.530432,
+    0.628613,
+    1.558772,
+    0.566667
+   ],
+   "S_orig": "nichts",
+   "S_replik": "nichts",
+   "ende_ueber_voll": 0,
+   "gesamt": "spart bei Neuberechnung nicht verlässlich, inkrementell offen",
+   "kern_m_max": 43,
+   "kern_m_median": 26.0,
+   "klasse": "fast_stark",
+   "m": 30,
+   "n": 100,
+   "orakel_median": 0.085187,
+   "suche_ueber_voll": 17
+  },
+  {
+   "E": [
+    "offen",
+    0.436468,
+    0.426879,
+    0.686747,
+    0.0
+   ],
+   "R": 10000,
+   "S": [
+    "nichts",
+    0.621575,
+    0.609139,
+    1.08934,
+    0.4
+   ],
+   "S_orig": "nichts",
+   "S_replik": "nichts",
+   "ende_ueber_voll": 0,
+   "gesamt": "spart bei Neuberechnung nicht verlässlich, inkrementell offen",
+   "kern_m_max": 53,
+   "kern_m_median": 31.0,
+   "klasse": "fast_stark",
+   "m": 30,
+   "n": 200,
+   "orakel_median": 0.031183,
+   "suche_ueber_voll": 12
+  },
+  {
+   "E": [
+    "offen",
+    0.437392,
+    0.433386,
+    0.910833,
+    0.0
+   ],
+   "R": 10000,
+   "S": [
+    "nichts",
+    0.619808,
+    0.61176,
+    1.522094,
+    0.4
+   ],
+   "S_orig": "nichts",
+   "S_replik": "nichts",
+   "ende_ueber_voll": 0,
+   "gesamt": "spart bei Neuberechnung nicht verlässlich, inkrementell offen",
+   "kern_m_max": 63,
+   "kern_m_median": 48.0,
+   "klasse": "fast_stark",
+   "m": 30,
+   "n": 400,
+   "orakel_median": 0.019628,
+   "suche_ueber_voll": 12
+  },
+  {
+   "E": [
+    "spart",
+    0.173128,
+    0.16838,
+    0.175824,
+    0.0
+   ],
+   "R": 1000,
+   "S": [
+    "spart",
+    0.233409,
+    0.227877,
+    0.234871,
+    0.0
+   ],
+   "S_orig": "spart",
+   "S_replik": "spart",
+   "ende_ueber_voll": 0,
+   "gesamt": "spart",
+   "kern_m_max": 19,
+   "kern_m_median": 13.0,
+   "klasse": "teilsumme",
+   "m": 30,
+   "n": 50,
+   "orakel_median": 0.100429,
+   "suche_ueber_voll": 0
+  },
+  {
+   "E": [
+    "spart",
+    0.042417,
+    0.041241,
+    0.04285,
+    0.0
+   ],
+   "R": 1000,
+   "S": [
+    "spart",
+    0.057226,
+    0.055245,
+    0.058189,
+    0.0
+   ],
+   "S_orig": "spart",
+   "S_replik": "spart",
+   "ende_ueber_voll": 0,
+   "gesamt": "spart",
+   "kern_m_max": 19,
+   "kern_m_median": 14.0,
+   "klasse": "teilsumme",
+   "m": 30,
+   "n": 100,
+   "orakel_median": 0.02877,
+   "suche_ueber_voll": 0
+  },
+  {
+   "E": [
+    "spart",
+    0.023723,
+    0.011182,
+    0.037795,
+    0.0
+   ],
+   "R": 1000,
+   "S": [
+    "spart",
+    0.031884,
+    0.015232,
+    0.051248,
+    0.0
+   ],
+   "S_orig": "spart",
+   "S_replik": "spart",
+   "ende_ueber_voll": 0,
+   "gesamt": "spart",
+   "kern_m_max": 25,
+   "kern_m_median": 18.0,
+   "klasse": "teilsumme",
+   "m": 30,
+   "n": 200,
+   "orakel_median": 0.011826,
+   "suche_ueber_voll": 0
+  },
+  {
+   "E": [
+    "spart",
+    0.009819,
+    0.009552,
+    0.009878,
+    0.0
+   ],
+   "R": 1000,
+   "S": [
+    "spart",
+    0.01328,
+    0.013,
+    0.013454,
+    0.0
+   ],
+   "S_orig": "spart",
+   "S_replik": "spart",
+   "ende_ueber_voll": 0,
+   "gesamt": "spart",
+   "kern_m_max": 41,
+   "kern_m_median": 22.0,
+   "klasse": "teilsumme",
+   "m": 30,
+   "n": 400,
+   "orakel_median": 0.004345,
+   "suche_ueber_voll": 0
+  },
+  {
+   "E": [
+    "spart",
+    0.184648,
+    0.176943,
+    0.186244,
+    0.0
+   ],
+   "R": 10000,
+   "S": [
+    "spart",
+    0.247655,
+    0.237499,
+    0.254212,
+    0.0
+   ],
+   "S_orig": "spart",
+   "S_replik": "spart",
+   "ende_ueber_voll": 0,
+   "gesamt": "spart",
+   "kern_m_max": 19,
+   "kern_m_median": 17.0,
+   "klasse": "teilsumme",
+   "m": 30,
+   "n": 50,
+   "orakel_median": 0.166975,
+   "suche_ueber_voll": 0
+  },
+  {
+   "E": [
+    "spart",
+    0.044413,
+    0.043774,
+    0.045603,
+    0.0
+   ],
+   "R": 10000,
+   "S": [
+    "spart",
+    0.060376,
+    0.059442,
+    0.06127,
+    0.0
+   ],
+   "S_orig": "spart",
+   "S_replik": "spart",
+   "ende_ueber_voll": 0,
+   "gesamt": "spart",
+   "kern_m_max": 23,
+   "kern_m_median": 17.0,
+   "klasse": "teilsumme",
+   "m": 30,
+   "n": 100,
+   "orakel_median": 0.042338,
+   "suche_ueber_voll": 0
+  },
+  {
+   "E": [
+    "spart",
+    0.011721,
+    0.011123,
+    0.039959,
+    0.0
+   ],
+   "R": 10000,
+   "S": [
+    "spart",
+    0.016111,
+    0.015233,
+    0.053437,
+    0.0
+   ],
+   "S_orig": "spart",
+   "S_replik": "spart",
+   "ende_ueber_voll": 0,
+   "gesamt": "spart",
+   "kern_m_max": 29,
+   "kern_m_median": 17.0,
+   "klasse": "teilsumme",
+   "m": 30,
+   "n": 200,
+   "orakel_median": 0.010758,
+   "suche_ueber_voll": 0
+  },
+  {
+   "E": [
+    "spart",
+    0.00984,
+    0.009655,
+    0.009994,
+    0.0
+   ],
+   "R": 10000,
+   "S": [
+    "spart",
+    0.013282,
+    0.013038,
+    0.013466,
+    0.0
+   ],
+   "S_orig": "spart",
+   "S_replik": "spart",
+   "ende_ueber_voll": 0,
+   "gesamt": "spart",
+   "kern_m_max": 39,
+   "kern_m_median": 27.0,
+   "klasse": "teilsumme",
+   "m": 30,
+   "n": 400,
+   "orakel_median": 0.006539,
+   "suche_ueber_voll": 0
+  }
+ ],
+ "kern_gebuendelt": {
+  "fast_stark": {
+   "100": {
+    "instanzen": 60,
+    "max": 43,
+    "median": 21.0
+   },
+   "200": {
+    "instanzen": 60,
+    "max": 53,
+    "median": 29.0
+   },
+   "400": {
+    "instanzen": 60,
+    "max": 63,
+    "median": 42.0
+   },
+   "50": {
+    "instanzen": 60,
+    "max": 33,
+    "median": 15.0
+   }
+  },
+  "invers_stark": {
+   "100": {
+    "instanzen": 60,
+    "max": 23,
+    "median": 13.0
+   },
+   "200": {
+    "instanzen": 60,
+    "max": 27,
+    "median": 18.0
+   },
+   "400": {
+    "instanzen": 60,
+    "max": 37,
+    "median": 24.0
+   },
+   "50": {
+    "instanzen": 60,
+    "max": 31,
+    "median": 11.0
+   }
+  },
+  "schwach": {
+   "100": {
+    "instanzen": 60,
+    "max": 94,
+    "median": 13.0
+   },
+   "200": {
+    "instanzen": 60,
+    "max": 185,
+    "median": 20.0
+   },
+   "400": {
+    "instanzen": 60,
+    "max": 395,
+    "median": 16.0
+   },
+   "50": {
+    "instanzen": 60,
+    "max": 49,
+    "median": 16.0
+   }
+  },
+  "stark": {
+   "100": {
+    "instanzen": 60,
+    "max": 23,
+    "median": 15.0
+   },
+   "200": {
+    "instanzen": 60,
+    "max": 27,
+    "median": 19.0
+   },
+   "400": {
+    "instanzen": 60,
+    "max": 37,
+    "median": 23.0
+   },
+   "50": {
+    "instanzen": 60,
+    "max": 21,
+    "median": 13.0
+   }
+  },
+  "teilsumme": {
+   "100": {
+    "instanzen": 60,
+    "max": 23,
+    "median": 15.0
+   },
+   "200": {
+    "instanzen": 60,
+    "max": 29,
+    "median": 17.0
+   },
+   "400": {
+    "instanzen": 60,
+    "max": 41,
+    "median": 25.0
+   },
+   "50": {
+    "instanzen": 60,
+    "max": 19,
+    "median": 15.0
+   }
+  },
+  "unkorreliert": {
+   "100": {
+    "instanzen": 60,
+    "max": 69,
+    "median": 7.0
+   },
+   "200": {
+    "instanzen": 60,
+    "max": 127,
+    "median": 11.0
+   },
+   "400": {
+    "instanzen": 60,
+    "max": 181,
+    "median": 14.0
+   },
+   "50": {
+    "instanzen": 60,
+    "max": 31,
+    "median": 5.0
+   }
+  }
+ },
+ "kern_s_gleich_orig_replik": 42,
+ "kipp": [
+  {
+   "R": 1000,
+   "beob": 6,
+   "f": 25,
+   "hi": 6,
+   "klasse": "unkorreliert",
+   "lo": 6,
+   "n": [
+    20,
+    40,
+    60,
+    80,
+    100,
+    150
+   ],
+   "text": "**Kein Kipp bis n = 150:** der Median bleibt unter 10^4 Knoten, und weniger als die Hälfte der Instanzen wird abgebrochen.",
+   "zellen": [
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 72.0,
+     "p10": 32.0,
+     "p25": 42.0,
+     "p75": 91.0,
+     "p90": 127.4
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 161.0,
+     "p10": 64.7,
+     "p25": 112.75,
+     "p75": 224.25,
+     "p90": 292.8
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 279.5,
+     "p10": 120.7,
+     "p25": 217.25,
+     "p75": 368.75,
+     "p90": 483.3
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 305.5,
+     "p10": 120.4,
+     "p25": 169.75,
+     "p75": 449.5,
+     "p90": 635.0
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 408.0,
+     "p10": 228.7,
+     "p25": 323.0,
+     "p75": 633.5,
+     "p90": 699.1
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 452.5,
+     "p10": 206.9,
+     "p25": 228.25,
+     "p75": 932.75,
+     "p90": 1171.7
+    }
+   ],
+   "zwilling": false
+  },
+  {
+   "R": 100,
+   "beob": 6,
+   "f": 50,
+   "hi": 6,
+   "klasse": "unkorreliert",
+   "lo": 6,
+   "n": [
+    20,
+    40,
+    60,
+    80,
+    100,
+    150
+   ],
+   "text": "**Kein Kipp bis n = 150:** der Median bleibt unter 10^4 Knoten, und weniger als die Hälfte der Instanzen wird abgebrochen.",
+   "zellen": [
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 38.0,
+     "p10": 21.8,
+     "p25": 31.75,
+     "p75": 66.0,
+     "p90": 88.9
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 96.5,
+     "p10": 58.9,
+     "p25": 73.75,
+     "p75": 125.25,
+     "p90": 155.1
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 130.5,
+     "p10": 91.5,
+     "p25": 106.0,
+     "p75": 222.0,
+     "p90": 265.7
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 186.0,
+     "p10": 120.4,
+     "p25": 141.75,
+     "p75": 297.75,
+     "p90": 405.4
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 252.5,
+     "p10": 158.8,
+     "p25": 204.25,
+     "p75": 391.25,
+     "p90": 427.7
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 277.0,
+     "p10": 122.5,
+     "p25": 202.25,
+     "p75": 421.5,
+     "p90": 572.9
+    }
+   ],
+   "zwilling": false
+  },
+  {
+   "R": 1000,
+   "beob": 6,
+   "f": 50,
+   "hi": 6,
+   "klasse": "unkorreliert",
+   "lo": 6,
+   "n": [
+    20,
+    40,
+    60,
+    80,
+    100,
+    150
+   ],
+   "text": "**Kein Kipp bis n = 150:** der Median bleibt unter 10^4 Knoten, und weniger als die Hälfte der Instanzen wird abgebrochen.",
+   "zellen": [
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 52.0,
+     "p10": 36.0,
+     "p25": 46.0,
+     "p75": 69.0,
+     "p90": 104.3
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 110.0,
+     "p10": 67.9,
+     "p25": 77.0,
+     "p75": 174.5,
+     "p90": 252.6
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 180.0,
+     "p10": 99.8,
+     "p25": 123.25,
+     "p75": 270.25,
+     "p90": 348.9
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 268.0,
+     "p10": 140.2,
+     "p25": 199.75,
+     "p75": 466.5,
+     "p90": 519.0
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 329.5,
+     "p10": 184.5,
+     "p25": 228.25,
+     "p75": 490.5,
+     "p90": 675.8
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 571.0,
+     "p10": 306.6,
+     "p25": 392.25,
+     "p75": 837.0,
+     "p90": 1099.9
+    }
+   ],
+   "zwilling": false
+  },
+  {
+   "R": 10000,
+   "beob": 6,
+   "f": 50,
+   "hi": 6,
+   "klasse": "unkorreliert",
+   "lo": 6,
+   "n": [
+    20,
+    40,
+    60,
+    80,
+    100,
+    150
+   ],
+   "text": "**Kein Kipp bis n = 150:** der Median bleibt unter 10^4 Knoten, und weniger als die Hälfte der Instanzen wird abgebrochen.",
+   "zellen": [
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 51.0,
+     "p10": 33.0,
+     "p25": 41.0,
+     "p75": 63.25,
+     "p90": 98.6
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 120.0,
+     "p10": 73.6,
+     "p25": 85.75,
+     "p75": 172.75,
+     "p90": 306.9
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 227.0,
+     "p10": 104.8,
+     "p25": 147.25,
+     "p75": 324.25,
+     "p90": 362.1
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 256.0,
+     "p10": 144.8,
+     "p25": 191.75,
+     "p75": 401.5,
+     "p90": 550.2
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 374.0,
+     "p10": 225.6,
+     "p25": 285.0,
+     "p75": 469.75,
+     "p90": 683.7
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 657.0,
+     "p10": 393.2,
+     "p25": 513.75,
+     "p75": 909.0,
+     "p90": 1047.1
+    }
+   ],
+   "zwilling": false
+  },
+  {
+   "R": 1000,
+   "beob": 6,
+   "f": 75,
+   "hi": 6,
+   "klasse": "unkorreliert",
+   "lo": 6,
+   "n": [
+    20,
+    40,
+    60,
+    80,
+    100,
+    150
+   ],
+   "text": "**Kein Kipp bis n = 150:** der Median bleibt unter 10^4 Knoten, und weniger als die Hälfte der Instanzen wird abgebrochen.",
+   "zellen": [
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 41.5,
+     "p10": 36.0,
+     "p25": 37.0,
+     "p75": 50.25,
+     "p90": 61.3
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 98.5,
+     "p10": 74.0,
+     "p25": 80.5,
+     "p75": 127.75,
+     "p90": 164.8
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 159.0,
+     "p10": 107.9,
+     "p25": 122.5,
+     "p75": 235.5,
+     "p90": 262.2
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 205.0,
+     "p10": 149.7,
+     "p25": 157.5,
+     "p75": 238.25,
+     "p90": 298.2
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 246.5,
+     "p10": 182.5,
+     "p25": 201.75,
+     "p75": 328.75,
+     "p90": 372.6
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 401.0,
+     "p10": 284.0,
+     "p25": 348.75,
+     "p75": 533.25,
+     "p90": 651.8
+    }
+   ],
+   "zwilling": false
+  },
+  {
+   "R": 1000,
+   "beob": 6,
+   "f": 25,
+   "hi": 6,
+   "klasse": "schwach",
+   "lo": 6,
+   "n": [
+    20,
+    40,
+    60,
+    80,
+    100,
+    150
+   ],
+   "text": "**Kein Kipp bis n = 150:** der Median bleibt unter 10^4 Knoten, und weniger als die Hälfte der Instanzen wird abgebrochen.",
+   "zellen": [
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 161.0,
+     "p10": 78.6,
+     "p25": 101.25,
+     "p75": 275.25,
+     "p90": 381.1
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 446.5,
+     "p10": 145.2,
+     "p25": 227.0,
+     "p75": 759.0,
+     "p90": 961.0
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 714.5,
+     "p10": 204.4,
+     "p25": 444.0,
+     "p75": 1251.25,
+     "p90": 1622.6
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 930.0,
+     "p10": 260.6,
+     "p25": 432.5,
+     "p75": 1302.0,
+     "p90": 1913.8
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 1338.0,
+     "p10": 448.2,
+     "p25": 897.75,
+     "p75": 2327.0,
+     "p90": 3538.9
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 2221.5,
+     "p10": 841.8,
+     "p25": 1363.0,
+     "p75": 3810.0,
+     "p90": 4750.1
+    }
+   ],
+   "zwilling": false
+  },
+  {
+   "R": 100,
+   "beob": 6,
+   "f": 50,
+   "hi": 6,
+   "klasse": "schwach",
+   "lo": 6,
+   "n": [
+    20,
+    40,
+    60,
+    80,
+    100,
+    150
+   ],
+   "text": "**Kein Kipp bis n = 150:** der Median bleibt unter 10^4 Knoten, und weniger als die Hälfte der Instanzen wird abgebrochen.",
+   "zellen": [
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 114.5,
+     "p10": 56.5,
+     "p25": 72.75,
+     "p75": 174.25,
+     "p90": 298.7
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 199.0,
+     "p10": 47.5,
+     "p25": 127.5,
+     "p75": 380.25,
+     "p90": 469.4
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 207.0,
+     "p10": 79.5,
+     "p25": 147.25,
+     "p75": 353.5,
+     "p90": 552.4
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 204.5,
+     "p10": 74.0,
+     "p25": 130.75,
+     "p75": 431.0,
+     "p90": 567.3
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 274.5,
+     "p10": 91.0,
+     "p25": 142.25,
+     "p75": 484.0,
+     "p90": 544.7
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 241.5,
+     "p10": 1.0,
+     "p25": 130.25,
+     "p75": 369.0,
+     "p90": 587.3
+    }
+   ],
+   "zwilling": false
+  },
+  {
+   "R": 1000,
+   "beob": 6,
+   "f": 50,
+   "hi": 6,
+   "klasse": "schwach",
+   "lo": 6,
+   "n": [
+    20,
+    40,
+    60,
+    80,
+    100,
+    150
+   ],
+   "text": "**Kein Kipp bis n = 150:** der Median bleibt unter 10^4 Knoten, und weniger als die Hälfte der Instanzen wird abgebrochen.",
+   "zellen": [
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 155.5,
+     "p10": 60.5,
+     "p25": 112.25,
+     "p75": 250.75,
+     "p90": 327.7
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 357.5,
+     "p10": 113.7,
+     "p25": 165.25,
+     "p75": 580.25,
+     "p90": 852.8
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 717.0,
+     "p10": 279.5,
+     "p25": 446.0,
+     "p75": 1214.0,
+     "p90": 1650.5
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 1000.5,
+     "p10": 158.4,
+     "p25": 446.25,
+     "p75": 1523.0,
+     "p90": 2812.9
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 1146.5,
+     "p10": 310.4,
+     "p25": 522.75,
+     "p75": 2066.5,
+     "p90": 2661.5
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 1689.5,
+     "p10": 486.8,
+     "p25": 770.25,
+     "p75": 3032.25,
+     "p90": 3858.6
+    }
+   ],
+   "zwilling": false
+  },
+  {
+   "R": 10000,
+   "beob": 6,
+   "f": 50,
+   "hi": 6,
+   "klasse": "schwach",
+   "lo": 6,
+   "n": [
+    20,
+    40,
+    60,
+    80,
+    100,
+    150
+   ],
+   "text": "**Kein Kipp bis n = 150:** der Median bleibt unter 10^4 Knoten, und weniger als die Hälfte der Instanzen wird abgebrochen.",
+   "zellen": [
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 155.5,
+     "p10": 67.9,
+     "p25": 94.0,
+     "p75": 255.25,
+     "p90": 441.3
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 387.5,
+     "p10": 146.9,
+     "p25": 224.75,
+     "p75": 820.0,
+     "p90": 1231.4
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 839.0,
+     "p10": 287.0,
+     "p25": 460.75,
+     "p75": 1388.75,
+     "p90": 1735.0
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 1001.0,
+     "p10": 322.7,
+     "p25": 635.75,
+     "p75": 1665.75,
+     "p90": 2609.4
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 1346.5,
+     "p10": 382.5,
+     "p25": 838.25,
+     "p75": 2073.0,
+     "p90": 2759.1
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.025,
+     "m": 40,
+     "median": 1820.0,
+     "p10": 663.6,
+     "p25": 935.5,
+     "p75": 3110.0,
+     "p90": 4793.7
+    }
+   ],
+   "zwilling": false
+  },
+  {
+   "R": 1000,
+   "beob": 6,
+   "f": 75,
+   "hi": 6,
+   "klasse": "schwach",
+   "lo": 6,
+   "n": [
+    20,
+    40,
+    60,
+    80,
+    100,
+    150
+   ],
+   "text": "**Kein Kipp bis n = 150:** der Median bleibt unter 10^4 Knoten, und weniger als die Hälfte der Instanzen wird abgebrochen.",
+   "zellen": [
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 131.0,
+     "p10": 41.4,
+     "p25": 79.75,
+     "p75": 170.75,
+     "p90": 318.0
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 291.5,
+     "p10": 125.5,
+     "p25": 179.5,
+     "p75": 437.25,
+     "p90": 658.0
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 552.5,
+     "p10": 175.9,
+     "p25": 336.25,
+     "p75": 904.5,
+     "p90": 1014.3
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 718.5,
+     "p10": 247.1,
+     "p25": 443.25,
+     "p75": 1076.0,
+     "p90": 1407.8
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 868.5,
+     "p10": 367.6,
+     "p25": 527.25,
+     "p75": 1342.0,
+     "p90": 1676.4
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 1188.5,
+     "p10": 548.9,
+     "p25": 914.25,
+     "p75": 2064.25,
+     "p90": 3462.9
+    }
+   ],
+   "zwilling": false
+  },
+  {
+   "R": 1000,
+   "beob": 2,
+   "f": 25,
+   "hi": 3,
+   "klasse": "stark",
+   "lo": 2,
+   "n": [
+    20,
+    40,
+    60,
+    80,
+    100,
+    150
+   ],
+   "text": "**Kipp bei n = 60 bis 80** (zwei benachbarte Rasterstufen; die Rasterbreite ist keine Schwelle).",
+   "zellen": [
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 294.5,
+     "p10": 41.8,
+     "p25": 121.75,
+     "p75": 690.25,
+     "p90": 1180.1
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.3,
+     "m": 40,
+     "median": 2264.0,
+     "p10": 182.3,
+     "p25": 483.75,
+     "p75": 12351.5,
+     "p90": 49703.4
+    },
+    {
+     "abbruch": 0.05,
+     "anteil_kipp": 0.6,
+     "m": 40,
+     "median": 28679.0,
+     "p10": 307.8,
+     "p25": 1657.5,
+     "p75": 98621.25,
+     "p90": 521606.3
+    },
+    {
+     "abbruch": 0.25,
+     "anteil_kipp": 0.65,
+     "m": 40,
+     "median": 44583.5,
+     "p10": 614.7,
+     "p25": 2016.25,
+     "p75": 798746.0,
+     "p90": 1000001.0
+    },
+    {
+     "abbruch": 0.375,
+     "anteil_kipp": 0.675,
+     "m": 40,
+     "median": 238718.5,
+     "p10": 1314.6,
+     "p25": 6787.75,
+     "p75": 1000001.0,
+     "p90": 1000001.0
+    },
+    {
+     "abbruch": 0.625,
+     "anteil_kipp": 0.825,
+     "m": 40,
+     "median": 1000001.0,
+     "p10": 6412.6,
+     "p25": 52817.5,
+     "p75": 1000001.0,
+     "p90": 1000001.0
+    }
+   ],
+   "zwilling": false
+  },
+  {
+   "R": 100,
+   "beob": 2,
+   "f": 50,
+   "hi": 2,
+   "klasse": "stark",
+   "lo": 2,
+   "n": [
+    20,
+    40,
+    60,
+    80,
+    100,
+    150
+   ],
+   "text": "**Kipp bei n = 60** (Median der Knoten mindestens 10^4 oder mindestens die Hälfte der Instanzen abgebrochen; Raster 20).",
+   "zellen": [
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 186.0,
+     "p10": 49.2,
+     "p25": 77.75,
+     "p75": 444.25,
+     "p90": 1032.5
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.325,
+     "m": 40,
+     "median": 2084.0,
+     "p10": 136.4,
+     "p25": 290.0,
+     "p75": 14265.0,
+     "p90": 49277.8
+    },
+    {
+     "abbruch": 0.15,
+     "anteil_kipp": 0.6,
+     "m": 40,
+     "median": 27299.5,
+     "p10": 181.6,
+     "p25": 1379.75,
+     "p75": 285113.75,
+     "p90": 1000001.0
+    },
+    {
+     "abbruch": 0.175,
+     "anteil_kipp": 0.55,
+     "m": 40,
+     "median": 21918.0,
+     "p10": 257.0,
+     "p25": 1086.25,
+     "p75": 321714.75,
+     "p90": 1000001.0
+    },
+    {
+     "abbruch": 0.45,
+     "anteil_kipp": 0.625,
+     "m": 40,
+     "median": 364686.5,
+     "p10": 299.2,
+     "p25": 1368.25,
+     "p75": 1000001.0,
+     "p90": 1000001.0
+    },
+    {
+     "abbruch": 0.7,
+     "anteil_kipp": 0.85,
+     "m": 40,
+     "median": 1000001.0,
+     "p10": 1048.3,
+     "p25": 246322.75,
+     "p75": 1000001.0,
+     "p90": 1000001.0
+    }
+   ],
+   "zwilling": false
+  },
+  {
+   "R": 1000,
+   "beob": 2,
+   "f": 50,
+   "hi": 3,
+   "klasse": "stark",
+   "lo": 2,
+   "n": [
+    20,
+    40,
+    60,
+    80,
+    100,
+    150
+   ],
+   "text": "**Kipp bei n = 60 bis 80** (zwei benachbarte Rasterstufen; die Rasterbreite ist keine Schwelle).",
+   "zellen": [
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 344.0,
+     "p10": 113.0,
+     "p25": 193.75,
+     "p75": 745.5,
+     "p90": 1497.0
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.4,
+     "m": 40,
+     "median": 4043.0,
+     "p10": 174.2,
+     "p25": 723.25,
+     "p75": 25723.75,
+     "p90": 97509.6
+    },
+    {
+     "abbruch": 0.125,
+     "anteil_kipp": 0.575,
+     "m": 40,
+     "median": 33853.0,
+     "p10": 617.9,
+     "p25": 2510.75,
+     "p75": 171186.75,
+     "p90": 1000001.0
+    },
+    {
+     "abbruch": 0.425,
+     "anteil_kipp": 0.75,
+     "m": 40,
+     "median": 561457.5,
+     "p10": 1560.4,
+     "p25": 9577.75,
+     "p75": 1000001.0,
+     "p90": 1000001.0
+    },
+    {
+     "abbruch": 0.575,
+     "anteil_kipp": 0.85,
+     "m": 40,
+     "median": 1000001.0,
+     "p10": 2799.0,
+     "p25": 184462.25,
+     "p75": 1000001.0,
+     "p90": 1000001.0
+    },
+    {
+     "abbruch": 0.675,
+     "anteil_kipp": 0.9,
+     "m": 40,
+     "median": 1000001.0,
+     "p10": 13777.5,
+     "p25": 505314.0,
+     "p75": 1000001.0,
+     "p90": 1000001.0
+    }
+   ],
+   "zwilling": false
+  },
+  {
+   "R": 10000,
+   "beob": 2,
+   "f": 50,
+   "hi": 2,
+   "klasse": "stark",
+   "lo": 1,
+   "n": [
+    20,
+    40,
+    60,
+    80,
+    100,
+    150
+   ],
+   "text": "**Kipp bei n = 40 bis 60** (zwei benachbarte Rasterstufen; die Rasterbreite ist keine Schwelle).",
+   "zellen": [
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.025,
+     "m": 40,
+     "median": 420.0,
+     "p10": 66.9,
+     "p25": 131.5,
+     "p75": 1303.75,
+     "p90": 2084.0
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.4,
+     "m": 40,
+     "median": 4030.0,
+     "p10": 250.3,
+     "p25": 746.5,
+     "p75": 41045.5,
+     "p90": 119324.4
+    },
+    {
+     "abbruch": 0.15,
+     "anteil_kipp": 0.675,
+     "m": 40,
+     "median": 56364.5,
+     "p10": 264.7,
+     "p25": 2812.75,
+     "p75": 245973.25,
+     "p90": 1000001.0
+    },
+    {
+     "abbruch": 0.375,
+     "anteil_kipp": 0.825,
+     "m": 40,
+     "median": 629934.5,
+     "p10": 3432.9,
+     "p25": 52601.5,
+     "p75": 1000001.0,
+     "p90": 1000001.0
+    },
+    {
+     "abbruch": 0.625,
+     "anteil_kipp": 0.875,
+     "m": 40,
+     "median": 1000001.0,
+     "p10": 8970.5,
+     "p25": 42213.0,
+     "p75": 1000001.0,
+     "p90": 1000001.0
+    },
+    {
+     "abbruch": 0.7,
+     "anteil_kipp": 0.9,
+     "m": 40,
+     "median": 1000001.0,
+     "p10": 15771.5,
+     "p25": 401510.75,
+     "p75": 1000001.0,
+     "p90": 1000001.0
+    }
+   ],
+   "zwilling": false
+  },
+  {
+   "R": 1000,
+   "beob": 2,
+   "f": 75,
+   "hi": 2,
+   "klasse": "stark",
+   "lo": 2,
+   "n": [
+    20,
+    40,
+    60,
+    80,
+    100,
+    150
+   ],
+   "text": "**Kipp bei n = 60** (Median der Knoten mindestens 10^4 oder mindestens die Hälfte der Instanzen abgebrochen; Raster 20).",
+   "zellen": [
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 328.0,
+     "p10": 82.0,
+     "p25": 186.5,
+     "p75": 1182.0,
+     "p90": 2478.2
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.225,
+     "m": 40,
+     "median": 1487.0,
+     "p10": 184.4,
+     "p25": 347.0,
+     "p75": 8894.0,
+     "p90": 15319.6
+    },
+    {
+     "abbruch": 0.15,
+     "anteil_kipp": 0.725,
+     "m": 40,
+     "median": 101137.5,
+     "p10": 967.6,
+     "p25": 7271.25,
+     "p75": 350735.0,
+     "p90": 1000001.0
+    },
+    {
+     "abbruch": 0.35,
+     "anteil_kipp": 0.675,
+     "m": 40,
+     "median": 254620.5,
+     "p10": 1063.7,
+     "p25": 3955.25,
+     "p75": 1000001.0,
+     "p90": 1000001.0
+    },
+    {
+     "abbruch": 0.75,
+     "anteil_kipp": 0.9,
+     "m": 40,
+     "median": 1000001.0,
+     "p10": 19171.5,
+     "p25": 971663.25,
+     "p75": 1000001.0,
+     "p90": 1000001.0
+    },
+    {
+     "abbruch": 0.725,
+     "anteil_kipp": 0.875,
+     "m": 40,
+     "median": 1000001.0,
+     "p10": 4210.7,
+     "p25": 576137.75,
+     "p75": 1000001.0,
+     "p90": 1000001.0
+    }
+   ],
+   "zwilling": false
+  },
+  {
+   "R": 1000,
+   "beob": 2,
+   "f": 25,
+   "hi": 3,
+   "klasse": "invers_stark",
+   "lo": 2,
+   "n": [
+    20,
+    40,
+    60,
+    80,
+    100,
+    150
+   ],
+   "text": "**Kipp bei n = 60 bis 80** (zwei benachbarte Rasterstufen; die Rasterbreite ist keine Schwelle).",
+   "zellen": [
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 138.5,
+     "p10": 30.6,
+     "p25": 63.75,
+     "p75": 478.5,
+     "p90": 677.0
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.35,
+     "m": 40,
+     "median": 1902.5,
+     "p10": 376.5,
+     "p25": 545.75,
+     "p75": 25735.75,
+     "p90": 37727.1
+    },
+    {
+     "abbruch": 0.15,
+     "anteil_kipp": 0.575,
+     "m": 40,
+     "median": 17155.0,
+     "p10": 493.5,
+     "p25": 1399.25,
+     "p75": 393830.5,
+     "p90": 1000001.0
+    },
+    {
+     "abbruch": 0.275,
+     "anteil_kipp": 0.6,
+     "m": 40,
+     "median": 399171.5,
+     "p10": 652.1,
+     "p25": 1345.75,
+     "p75": 1000001.0,
+     "p90": 1000001.0
+    },
+    {
+     "abbruch": 0.525,
+     "anteil_kipp": 0.825,
+     "m": 40,
+     "median": 1000001.0,
+     "p10": 2049.6,
+     "p25": 146258.75,
+     "p75": 1000001.0,
+     "p90": 1000001.0
+    },
+    {
+     "abbruch": 0.675,
+     "anteil_kipp": 0.9,
+     "m": 40,
+     "median": 1000001.0,
+     "p10": 19925.5,
+     "p25": 477528.0,
+     "p75": 1000001.0,
+     "p90": 1000001.0
+    }
+   ],
+   "zwilling": false
+  },
+  {
+   "R": 100,
+   "beob": 3,
+   "f": 50,
+   "hi": 3,
+   "klasse": "invers_stark",
+   "lo": 3,
+   "n": [
+    20,
+    40,
+    60,
+    80,
+    100,
+    150
+   ],
+   "text": "**Kipp bei n = 80** (Median der Knoten mindestens 10^4 oder mindestens die Hälfte der Instanzen abgebrochen; Raster 20).",
+   "zellen": [
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 135.0,
+     "p10": 25.7,
+     "p25": 98.0,
+     "p75": 200.25,
+     "p90": 331.8
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.075,
+     "m": 40,
+     "median": 200.5,
+     "p10": 26.0,
+     "p25": 97.75,
+     "p75": 4012.25,
+     "p90": 9028.9
+    },
+    {
+     "abbruch": 0.025,
+     "anteil_kipp": 0.275,
+     "m": 40,
+     "median": 1617.0,
+     "p10": 36.1,
+     "p25": 273.5,
+     "p75": 13494.0,
+     "p90": 151996.4
+    },
+    {
+     "abbruch": 0.075,
+     "anteil_kipp": 0.6,
+     "m": 40,
+     "median": 50247.0,
+     "p10": 103.3,
+     "p25": 731.5,
+     "p75": 291463.75,
+     "p90": 721288.7
+    },
+    {
+     "abbruch": 0.175,
+     "anteil_kipp": 0.525,
+     "m": 40,
+     "median": 12669.0,
+     "p10": 71.5,
+     "p25": 333.25,
+     "p75": 403738.5,
+     "p90": 1000001.0
+    },
+    {
+     "abbruch": 0.5,
+     "anteil_kipp": 0.7,
+     "m": 40,
+     "median": 866544.5,
+     "p10": 412.7,
+     "p25": 3208.25,
+     "p75": 1000001.0,
+     "p90": 1000001.0
+    }
+   ],
+   "zwilling": false
+  },
+  {
+   "R": 1000,
+   "beob": 2,
+   "f": 50,
+   "hi": 3,
+   "klasse": "invers_stark",
+   "lo": 2,
+   "n": [
+    20,
+    40,
+    60,
+    80,
+    100,
+    150
+   ],
+   "text": "**Kipp bei n = 60 bis 80** (zwei benachbarte Rasterstufen; die Rasterbreite ist keine Schwelle).",
+   "zellen": [
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 203.0,
+     "p10": 40.7,
+     "p25": 75.0,
+     "p75": 346.75,
+     "p90": 2025.4
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.175,
+     "m": 40,
+     "median": 902.5,
+     "p10": 262.6,
+     "p25": 432.25,
+     "p75": 4197.75,
+     "p90": 25835.4
+    },
+    {
+     "abbruch": 0.025,
+     "anteil_kipp": 0.55,
+     "m": 40,
+     "median": 15109.0,
+     "p10": 561.3,
+     "p25": 1696.25,
+     "p75": 96892.0,
+     "p90": 229147.5
+    },
+    {
+     "abbruch": 0.175,
+     "anteil_kipp": 0.625,
+     "m": 40,
+     "median": 58331.5,
+     "p10": 300.4,
+     "p25": 2110.0,
+     "p75": 385967.5,
+     "p90": 1000001.0
+    },
+    {
+     "abbruch": 0.35,
+     "anteil_kipp": 0.65,
+     "m": 40,
+     "median": 52800.5,
+     "p10": 354.5,
+     "p25": 3241.25,
+     "p75": 1000001.0,
+     "p90": 1000001.0
+    },
+    {
+     "abbruch": 0.625,
+     "anteil_kipp": 0.775,
+     "m": 40,
+     "median": 1000001.0,
+     "p10": 1292.6,
+     "p25": 28411.5,
+     "p75": 1000001.0,
+     "p90": 1000001.0
+    }
+   ],
+   "zwilling": false
+  },
+  {
+   "R": 10000,
+   "beob": 3,
+   "f": 50,
+   "hi": 3,
+   "klasse": "invers_stark",
+   "lo": 2,
+   "n": [
+    20,
+    40,
+    60,
+    80,
+    100,
+    150
+   ],
+   "text": "**Kipp bei n = 60 bis 80** (zwei benachbarte Rasterstufen; die Rasterbreite ist keine Schwelle).",
+   "zellen": [
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 308.0,
+     "p10": 81.5,
+     "p25": 176.0,
+     "p75": 578.0,
+     "p90": 1356.5
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.325,
+     "m": 40,
+     "median": 3157.0,
+     "p10": 261.1,
+     "p25": 608.75,
+     "p75": 20512.5,
+     "p90": 36078.0
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.45,
+     "m": 40,
+     "median": 3672.0,
+     "p10": 430.8,
+     "p25": 1088.5,
+     "p75": 21953.0,
+     "p90": 179698.0
+    },
+    {
+     "abbruch": 0.275,
+     "anteil_kipp": 0.625,
+     "m": 40,
+     "median": 25684.5,
+     "p10": 818.2,
+     "p25": 3416.75,
+     "p75": 1000001.0,
+     "p90": 1000001.0
+    },
+    {
+     "abbruch": 0.325,
+     "anteil_kipp": 0.65,
+     "m": 40,
+     "median": 399111.5,
+     "p10": 1326.6,
+     "p25": 3392.0,
+     "p75": 1000001.0,
+     "p90": 1000001.0
+    },
+    {
+     "abbruch": 0.6,
+     "anteil_kipp": 0.925,
+     "m": 40,
+     "median": 1000001.0,
+     "p10": 13401.3,
+     "p25": 109015.5,
+     "p75": 1000001.0,
+     "p90": 1000001.0
+    }
+   ],
+   "zwilling": false
+  },
+  {
+   "R": 1000,
+   "beob": 3,
+   "f": 75,
+   "hi": 4,
+   "klasse": "invers_stark",
+   "lo": 3,
+   "n": [
+    20,
+    40,
+    60,
+    80,
+    100,
+    150
+   ],
+   "text": "**Kipp bei n = 80 bis 100** (zwei benachbarte Rasterstufen; die Rasterbreite ist keine Schwelle).",
+   "zellen": [
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 105.0,
+     "p10": 45.8,
+     "p25": 57.75,
+     "p75": 168.5,
+     "p90": 223.0
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.05,
+     "m": 40,
+     "median": 383.0,
+     "p10": 110.4,
+     "p25": 168.25,
+     "p75": 1116.5,
+     "p90": 4146.7
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.25,
+     "m": 40,
+     "median": 1601.5,
+     "p10": 200.0,
+     "p25": 417.0,
+     "p75": 8488.75,
+     "p90": 24479.1
+    },
+    {
+     "abbruch": 0.025,
+     "anteil_kipp": 0.5,
+     "m": 40,
+     "median": 12019.5,
+     "p10": 444.4,
+     "p25": 1177.75,
+     "p75": 75202.75,
+     "p90": 180786.3
+    },
+    {
+     "abbruch": 0.15,
+     "anteil_kipp": 0.65,
+     "m": 40,
+     "median": 23656.0,
+     "p10": 506.6,
+     "p25": 2009.75,
+     "p75": 154664.0,
+     "p90": 1000001.0
+    },
+    {
+     "abbruch": 0.425,
+     "anteil_kipp": 0.625,
+     "m": 40,
+     "median": 365286.0,
+     "p10": 638.0,
+     "p25": 1531.75,
+     "p75": 1000001.0,
+     "p90": 1000001.0
+    }
+   ],
+   "zwilling": false
+  },
+  {
+   "R": 1000,
+   "beob": 3,
+   "f": 25,
+   "hi": 3,
+   "klasse": "fast_stark",
+   "lo": 2,
+   "n": [
+    20,
+    40,
+    60,
+    80,
+    100,
+    150
+   ],
+   "text": "**Kipp bei n = 60 bis 80** (zwei benachbarte Rasterstufen; die Rasterbreite ist keine Schwelle).",
+   "zellen": [
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 272.0,
+     "p10": 46.6,
+     "p25": 86.0,
+     "p75": 678.5,
+     "p90": 1201.6
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.25,
+     "m": 40,
+     "median": 3410.5,
+     "p10": 276.1,
+     "p25": 633.5,
+     "p75": 9655.5,
+     "p90": 32449.0
+    },
+    {
+     "abbruch": 0.025,
+     "anteil_kipp": 0.475,
+     "m": 40,
+     "median": 8123.0,
+     "p10": 795.3,
+     "p25": 2166.0,
+     "p75": 90170.5,
+     "p90": 330116.9
+    },
+    {
+     "abbruch": 0.175,
+     "anteil_kipp": 0.675,
+     "m": 40,
+     "median": 82496.5,
+     "p10": 1701.6,
+     "p25": 3465.75,
+     "p75": 670873.75,
+     "p90": 1000001.0
+    },
+    {
+     "abbruch": 0.35,
+     "anteil_kipp": 0.825,
+     "m": 40,
+     "median": 92015.5,
+     "p10": 2208.6,
+     "p25": 17054.0,
+     "p75": 1000001.0,
+     "p90": 1000001.0
+    },
+    {
+     "abbruch": 0.525,
+     "anteil_kipp": 0.875,
+     "m": 40,
+     "median": 1000001.0,
+     "p10": 7913.6,
+     "p25": 63201.75,
+     "p75": 1000001.0,
+     "p90": 1000001.0
+    }
+   ],
+   "zwilling": false
+  },
+  {
+   "R": 100,
+   "f": 50,
+   "klasse": "fast_stark",
+   "n": [
+    20,
+    40,
+    60,
+    80,
+    100,
+    150
+   ],
+   "zellen": [
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 267.5,
+     "p10": 65.0,
+     "p25": 112.25,
+     "p75": 575.75,
+     "p90": 948.7
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.175,
+     "m": 40,
+     "median": 748.0,
+     "p10": 80.7,
+     "p25": 199.5,
+     "p75": 5711.75,
+     "p90": 39832.4
+    },
+    {
+     "abbruch": 0.225,
+     "anteil_kipp": 0.425,
+     "m": 40,
+     "median": 5077.5,
+     "p10": 183.8,
+     "p25": 688.75,
+     "p75": 237089.25,
+     "p90": 1000001.0
+    },
+    {
+     "abbruch": 0.375,
+     "anteil_kipp": 0.725,
+     "m": 40,
+     "median": 497986.0,
+     "p10": 351.3,
+     "p25": 3437.0,
+     "p75": 1000001.0,
+     "p90": 1000001.0
+    },
+    {
+     "abbruch": 0.375,
+     "anteil_kipp": 0.725,
+     "m": 40,
+     "median": 253037.5,
+     "p10": 2755.1,
+     "p25": 7496.25,
+     "p75": 1000001.0,
+     "p90": 1000001.0
+    },
+    {
+     "abbruch": 0.525,
+     "anteil_kipp": 0.725,
+     "m": 40,
+     "median": 1000001.0,
+     "p10": 1287.7,
+     "p25": 7395.25,
+     "p75": 1000001.0,
+     "p90": 1000001.0
+    }
+   ],
+   "zwilling": true
+  },
+  {
+   "R": 1000,
+   "beob": 2,
+   "f": 50,
+   "hi": 2,
+   "klasse": "fast_stark",
+   "lo": 2,
+   "n": [
+    20,
+    40,
+    60,
+    80,
+    100,
+    150
+   ],
+   "text": "**Kipp bei n = 60** (Median der Knoten mindestens 10^4 oder mindestens die Hälfte der Instanzen abgebrochen; Raster 20).",
+   "zellen": [
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 594.5,
+     "p10": 79.7,
+     "p25": 229.75,
+     "p75": 1295.25,
+     "p90": 2086.5
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.375,
+     "m": 40,
+     "median": 3096.0,
+     "p10": 177.6,
+     "p25": 627.5,
+     "p75": 32236.25,
+     "p90": 48196.2
+    },
+    {
+     "abbruch": 0.1,
+     "anteil_kipp": 0.7,
+     "m": 40,
+     "median": 34107.5,
+     "p10": 692.5,
+     "p25": 5963.75,
+     "p75": 284969.25,
+     "p90": 478349.3
+    },
+    {
+     "abbruch": 0.25,
+     "anteil_kipp": 0.8,
+     "m": 40,
+     "median": 92082.0,
+     "p10": 3245.0,
+     "p25": 11424.75,
+     "p75": 998735.75,
+     "p90": 1000001.0
+    },
+    {
+     "abbruch": 0.375,
+     "anteil_kipp": 0.75,
+     "m": 40,
+     "median": 171856.0,
+     "p10": 1588.9,
+     "p25": 13657.75,
+     "p75": 1000001.0,
+     "p90": 1000001.0
+    },
+    {
+     "abbruch": 0.625,
+     "anteil_kipp": 0.825,
+     "m": 40,
+     "median": 1000001.0,
+     "p10": 2282.6,
+     "p25": 36793.75,
+     "p75": 1000001.0,
+     "p90": 1000001.0
+    }
+   ],
+   "zwilling": false
+  },
+  {
+   "R": 10000,
+   "beob": 2,
+   "f": 50,
+   "hi": 3,
+   "klasse": "fast_stark",
+   "lo": 2,
+   "n": [
+    20,
+    40,
+    60,
+    80,
+    100,
+    150
+   ],
+   "text": "**Kipp bei n = 60 bis 80** (zwei benachbarte Rasterstufen; die Rasterbreite ist keine Schwelle).",
+   "zellen": [
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 417.5,
+     "p10": 73.4,
+     "p25": 198.5,
+     "p75": 1656.25,
+     "p90": 2081.8
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.3,
+     "m": 40,
+     "median": 4581.5,
+     "p10": 231.1,
+     "p25": 786.5,
+     "p75": 14114.0,
+     "p90": 69271.2
+    },
+    {
+     "abbruch": 0.125,
+     "anteil_kipp": 0.55,
+     "m": 40,
+     "median": 21710.0,
+     "p10": 414.9,
+     "p25": 970.75,
+     "p75": 124934.25,
+     "p90": 1000001.0
+    },
+    {
+     "abbruch": 0.1,
+     "anteil_kipp": 0.55,
+     "m": 40,
+     "median": 19380.0,
+     "p10": 229.0,
+     "p25": 1644.0,
+     "p75": 273318.5,
+     "p90": 996527.9
+    },
+    {
+     "abbruch": 0.525,
+     "anteil_kipp": 0.9,
+     "m": 40,
+     "median": 1000001.0,
+     "p10": 10353.6,
+     "p25": 49890.5,
+     "p75": 1000001.0,
+     "p90": 1000001.0
+    },
+    {
+     "abbruch": 0.675,
+     "anteil_kipp": 0.875,
+     "m": 40,
+     "median": 1000001.0,
+     "p10": 3130.7,
+     "p25": 170109.75,
+     "p75": 1000001.0,
+     "p90": 1000001.0
+    }
+   ],
+   "zwilling": false
+  },
+  {
+   "R": 1000,
+   "beob": 2,
+   "f": 75,
+   "hi": 3,
+   "klasse": "fast_stark",
+   "lo": 2,
+   "n": [
+    20,
+    40,
+    60,
+    80,
+    100,
+    150
+   ],
+   "text": "**Kipp bei n = 60 bis 80** (zwei benachbarte Rasterstufen; die Rasterbreite ist keine Schwelle).",
+   "zellen": [
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 226.0,
+     "p10": 79.4,
+     "p25": 132.0,
+     "p75": 396.0,
+     "p90": 2075.8
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.325,
+     "m": 40,
+     "median": 5789.0,
+     "p10": 204.4,
+     "p25": 766.0,
+     "p75": 21090.75,
+     "p90": 46866.9
+    },
+    {
+     "abbruch": 0.025,
+     "anteil_kipp": 0.55,
+     "m": 40,
+     "median": 42691.5,
+     "p10": 260.0,
+     "p25": 1161.25,
+     "p75": 169303.25,
+     "p90": 516478.3
+    },
+    {
+     "abbruch": 0.3,
+     "anteil_kipp": 0.775,
+     "m": 40,
+     "median": 62766.0,
+     "p10": 396.4,
+     "p25": 10700.0,
+     "p75": 1000001.0,
+     "p90": 1000001.0
+    },
+    {
+     "abbruch": 0.5,
+     "anteil_kipp": 0.775,
+     "m": 40,
+     "median": 752113.0,
+     "p10": 2113.4,
+     "p25": 10782.25,
+     "p75": 1000001.0,
+     "p90": 1000001.0
+    },
+    {
+     "abbruch": 0.55,
+     "anteil_kipp": 0.75,
+     "m": 40,
+     "median": 1000001.0,
+     "p10": 714.5,
+     "p25": 17997.5,
+     "p75": 1000001.0,
+     "p90": 1000001.0
+    }
+   ],
+   "zwilling": false
+  },
+  {
+   "R": 1000,
+   "beob": 6,
+   "f": 25,
+   "hi": 6,
+   "klasse": "teilsumme",
+   "lo": 6,
+   "n": [
+    20,
+    40,
+    60,
+    80,
+    100,
+    150
+   ],
+   "text": "**Kein Kipp bis n = 150:** der Median bleibt unter 10^4 Knoten, und weniger als die Hälfte der Instanzen wird abgebrochen.",
+   "zellen": [
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 181.0,
+     "p10": 53.1,
+     "p25": 117.5,
+     "p75": 335.0,
+     "p90": 745.9
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 144.0,
+     "p10": 1.0,
+     "p25": 71.75,
+     "p75": 256.25,
+     "p90": 477.9
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 185.5,
+     "p10": 1.0,
+     "p25": 116.0,
+     "p75": 292.5,
+     "p90": 457.6
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 209.5,
+     "p10": 1.0,
+     "p25": 135.0,
+     "p75": 310.75,
+     "p90": 451.8
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 206.0,
+     "p10": 1.0,
+     "p25": 104.75,
+     "p75": 376.25,
+     "p90": 594.5
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 252.0,
+     "p10": 1.0,
+     "p25": 121.0,
+     "p75": 386.25,
+     "p90": 881.7
+    }
+   ],
+   "zwilling": false
+  },
+  {
+   "R": 100,
+   "beob": 6,
+   "f": 50,
+   "hi": 6,
+   "klasse": "teilsumme",
+   "lo": 6,
+   "n": [
+    20,
+    40,
+    60,
+    80,
+    100,
+    150
+   ],
+   "text": "**Kein Kipp bis n = 150:** der Median bleibt unter 10^4 Knoten, und weniger als die Hälfte der Instanzen wird abgebrochen.",
+   "zellen": [
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 18.0,
+     "p10": 1.0,
+     "p25": 1.0,
+     "p75": 62.75,
+     "p90": 98.3
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 1.0,
+     "p10": 1.0,
+     "p25": 1.0,
+     "p75": 45.5,
+     "p90": 75.4
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 1.0,
+     "p10": 1.0,
+     "p25": 1.0,
+     "p75": 1.0,
+     "p90": 87.2
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 1.0,
+     "p10": 1.0,
+     "p25": 1.0,
+     "p75": 101.0,
+     "p90": 144.0
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 1.0,
+     "p10": 1.0,
+     "p25": 1.0,
+     "p75": 1.0,
+     "p90": 155.7
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 1.0,
+     "p10": 1.0,
+     "p25": 1.0,
+     "p75": 1.0,
+     "p90": 1.0
+    }
+   ],
+   "zwilling": false
+  },
+  {
+   "R": 1000,
+   "beob": 6,
+   "f": 50,
+   "hi": 6,
+   "klasse": "teilsumme",
+   "lo": 6,
+   "n": [
+    20,
+    40,
+    60,
+    80,
+    100,
+    150
+   ],
+   "text": "**Kein Kipp bis n = 150:** der Median bleibt unter 10^4 Knoten, und weniger als die Hälfte der Instanzen wird abgebrochen.",
+   "zellen": [
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 201.5,
+     "p10": 37.2,
+     "p25": 83.25,
+     "p75": 386.0,
+     "p90": 508.5
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 136.5,
+     "p10": 1.0,
+     "p25": 75.0,
+     "p75": 228.75,
+     "p90": 359.5
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 144.5,
+     "p10": 72.7,
+     "p25": 97.75,
+     "p75": 203.0,
+     "p90": 345.8
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 157.5,
+     "p10": 1.0,
+     "p25": 64.0,
+     "p75": 229.25,
+     "p90": 359.8
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 197.0,
+     "p10": 1.0,
+     "p25": 157.0,
+     "p75": 279.25,
+     "p90": 376.6
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 307.0,
+     "p10": 161.2,
+     "p25": 223.25,
+     "p75": 508.75,
+     "p90": 816.1
+    }
+   ],
+   "zwilling": false
+  },
+  {
+   "R": 10000,
+   "beob": 6,
+   "f": 50,
+   "hi": 6,
+   "klasse": "teilsumme",
+   "lo": 6,
+   "n": [
+    20,
+    40,
+    60,
+    80,
+    100,
+    150
+   ],
+   "text": "**Kein Kipp bis n = 150:** der Median bleibt unter 10^4 Knoten, und weniger als die Hälfte der Instanzen wird abgebrochen.",
+   "zellen": [
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.05,
+     "m": 40,
+     "median": 1428.5,
+     "p10": 214.1,
+     "p25": 591.0,
+     "p75": 3100.25,
+     "p90": 7464.7
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.025,
+     "m": 40,
+     "median": 1430.5,
+     "p10": 376.9,
+     "p25": 641.75,
+     "p75": 2114.0,
+     "p90": 4683.9
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 783.0,
+     "p10": 173.5,
+     "p25": 330.75,
+     "p75": 1863.75,
+     "p90": 2966.5
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 641.0,
+     "p10": 205.5,
+     "p25": 307.75,
+     "p75": 1149.25,
+     "p90": 1974.9
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 716.5,
+     "p10": 174.1,
+     "p25": 429.0,
+     "p75": 1407.0,
+     "p90": 2242.5
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 689.5,
+     "p10": 185.5,
+     "p25": 442.75,
+     "p75": 1392.25,
+     "p90": 1688.3
+    }
+   ],
+   "zwilling": false
+  },
+  {
+   "R": 1000,
+   "beob": 6,
+   "f": 75,
+   "hi": 6,
+   "klasse": "teilsumme",
+   "lo": 6,
+   "n": [
+    20,
+    40,
+    60,
+    80,
+    100,
+    150
+   ],
+   "text": "**Kein Kipp bis n = 150:** der Median bleibt unter 10^4 Knoten, und weniger als die Hälfte der Instanzen wird abgebrochen.",
+   "zellen": [
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 133.5,
+     "p10": 28.0,
+     "p25": 65.5,
+     "p75": 339.0,
+     "p90": 558.8
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 123.5,
+     "p10": 1.0,
+     "p25": 68.75,
+     "p75": 235.0,
+     "p90": 410.8
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 124.0,
+     "p10": 1.0,
+     "p25": 83.75,
+     "p75": 200.5,
+     "p90": 353.5
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 185.0,
+     "p10": 1.0,
+     "p25": 122.25,
+     "p75": 282.0,
+     "p90": 319.3
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 148.5,
+     "p10": 1.0,
+     "p25": 121.5,
+     "p75": 196.25,
+     "p90": 373.7
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 232.5,
+     "p10": 1.0,
+     "p25": 177.5,
+     "p75": 329.0,
+     "p90": 418.9
+    }
+   ],
+   "zwilling": false
+  }
+ ],
+ "rauschen": {
+  "max": 22.720412,
+  "max_replik": 5.818831,
+  "max_zwilling": 22.720412,
+  "replik_zellen": 18,
+  "replik_zellen_ueber_5": 1,
+  "zwilling": [
+   1.438172,
+   2.786096,
+   5.376563,
+   22.720412,
+   1.441235,
+   1.0
+  ]
+ },
+ "replik": {
+  "fast_stark": {
+   "abweichung": 0,
+   "anteil_kipp_pool": [
+    0.0,
+    0.3875,
+    0.6125,
+    0.7625,
+    0.825,
+    0.85
+   ],
+   "orig": [
+    2,
+    2,
+    2
+   ],
+   "pool": [
+    2,
+    2,
+    2
+   ],
+   "quotienten": [
+    1.669944,
+    1.191699,
+    2.413409,
+    1.24975,
+    5.818831,
+    1.325354
+   ],
+   "replik": [
+    2,
+    2,
+    3
+   ],
+   "zellen_replik": [
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 356.0,
+     "p10": 67.5,
+     "p25": 143.75,
+     "p75": 928.25,
+     "p90": 1918.9
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.4,
+     "m": 40,
+     "median": 3689.5,
+     "p10": 285.9,
+     "p25": 649.25,
+     "p75": 19029.75,
+     "p90": 41573.5
+    },
+    {
+     "abbruch": 0.05,
+     "anteil_kipp": 0.525,
+     "m": 40,
+     "median": 14132.5,
+     "p10": 228.2,
+     "p25": 2235.75,
+     "p75": 104222.25,
+     "p90": 283368.4
+    },
+    {
+     "abbruch": 0.35,
+     "anteil_kipp": 0.725,
+     "m": 40,
+     "median": 115079.5,
+     "p10": 607.1,
+     "p25": 7582.5,
+     "p75": 1000001.0,
+     "p90": 1000001.0
+    },
+    {
+     "abbruch": 0.525,
+     "anteil_kipp": 0.9,
+     "m": 40,
+     "median": 1000001.0,
+     "p10": 14342.2,
+     "p25": 185596.25,
+     "p75": 1000001.0,
+     "p90": 1000001.0
+    },
+    {
+     "abbruch": 0.5,
+     "anteil_kipp": 0.875,
+     "m": 40,
+     "median": 754516.0,
+     "p10": 3363.5,
+     "p25": 33246.75,
+     "p75": 1000001.0,
+     "p90": 1000001.0
+    }
+   ]
+  },
+  "invers_stark": {
+   "abweichung": 0,
+   "anteil_kipp_pool": [
+    0.0,
+    0.175,
+    0.5375,
+    0.6,
+    0.675,
+    0.775
+   ],
+   "orig": [
+    2,
+    2,
+    3
+   ],
+   "pool": [
+    2,
+    2,
+    3
+   ],
+   "quotienten": [
+    1.08867,
+    1.80277,
+    1.333069,
+    1.093517,
+    3.442259,
+    2.232693
+   ],
+   "replik": [
+    2,
+    2,
+    3
+   ],
+   "zellen_replik": [
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.0,
+     "m": 40,
+     "median": 221.0,
+     "p10": 91.4,
+     "p25": 135.0,
+     "p75": 432.5,
+     "p90": 1278.7
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.175,
+     "m": 40,
+     "median": 1627.0,
+     "p10": 250.1,
+     "p25": 384.25,
+     "p75": 6943.75,
+     "p90": 13152.2
+    },
+    {
+     "abbruch": 0.075,
+     "anteil_kipp": 0.525,
+     "m": 40,
+     "median": 11334.0,
+     "p10": 123.3,
+     "p25": 1070.25,
+     "p75": 53511.0,
+     "p90": 372591.2
+    },
+    {
+     "abbruch": 0.2,
+     "anteil_kipp": 0.575,
+     "m": 40,
+     "median": 53343.0,
+     "p10": 740.1,
+     "p25": 1626.25,
+     "p75": 361760.0,
+     "p90": 1000001.0
+    },
+    {
+     "abbruch": 0.375,
+     "anteil_kipp": 0.7,
+     "m": 40,
+     "median": 181753.0,
+     "p10": 1267.4,
+     "p25": 3187.75,
+     "p75": 1000001.0,
+     "p90": 1000001.0
+    },
+    {
+     "abbruch": 0.475,
+     "anteil_kipp": 0.775,
+     "m": 40,
+     "median": 447890.0,
+     "p10": 1500.4,
+     "p25": 37257.0,
+     "p75": 1000001.0,
+     "p90": 1000001.0
+    }
+   ]
+  },
+  "stark": {
+   "abweichung": 0,
+   "anteil_kipp_pool": [
+    0.0125,
+    0.425,
+    0.6,
+    0.7875,
+    0.8375,
+    0.8875
+   ],
+   "orig": [
+    2,
+    2,
+    3
+   ],
+   "pool": [
+    2,
+    2,
+    2
+   ],
+   "quotienten": [
+    1.056836,
+    1.495424,
+    1.123445,
+    1.096387,
+    1.0,
+    1.0
+   ],
+   "replik": [
+    2,
+    1,
+    2
+   ],
+   "zellen_replik": [
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.025,
+     "m": 40,
+     "median": 325.5,
+     "p10": 63.8,
+     "p25": 167.25,
+     "p75": 1071.5,
+     "p90": 2269.7
+    },
+    {
+     "abbruch": 0.0,
+     "anteil_kipp": 0.45,
+     "m": 40,
+     "median": 6046.0,
+     "p10": 259.0,
+     "p25": 1582.0,
+     "p75": 56840.0,
+     "p90": 160006.3
+    },
+    {
+     "abbruch": 0.1,
+     "anteil_kipp": 0.625,
+     "m": 40,
+     "median": 38032.0,
+     "p10": 271.4,
+     "p25": 4010.5,
+     "p75": 164506.25,
+     "p90": 879776.3
+    },
+    {
+     "abbruch": 0.4,
+     "anteil_kipp": 0.825,
+     "m": 40,
+     "median": 512098.0,
+     "p10": 915.7,
+     "p25": 29244.5,
+     "p75": 1000001.0,
+     "p90": 1000001.0
+    },
+    {
+     "abbruch": 0.7,
+     "anteil_kipp": 0.825,
+     "m": 40,
+     "median": 1000001.0,
+     "p10": 2328.9,
+     "p25": 293049.0,
+     "p75": 1000001.0,
+     "p90": 1000001.0
+    },
+    {
+     "abbruch": 0.7,
+     "anteil_kipp": 0.875,
+     "m": 40,
+     "median": 1000001.0,
+     "p10": 8922.6,
+     "p25": 468529.5,
+     "p75": 1000001.0,
+     "p90": 1000001.0
+    }
+   ]
+  }
+ },
+ "streuung": {
+  "fast_stark": [
+   15,
+   16
+  ],
+  "invers_stark": [
+   18,
+   20
+  ],
+  "schwach": [
+   1,
+   20
+  ],
+  "stark": [
+   17,
+   20
+  ],
+  "teilsumme": [
+   12,
+   20
+  ],
+  "unkorreliert": [
+   0,
+   20
+  ]
+ }
+}

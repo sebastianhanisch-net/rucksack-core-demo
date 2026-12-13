@@ -1,0 +1,61 @@
+klasse,n,inst,status,knoten,optimal,sekunden
+unkorreliert,60,0,Optimal,1,1,0.0087
+unkorreliert,60,1,Optimal,1,1,0.0176
+unkorreliert,60,2,Optimal,1,1,0.0084
+unkorreliert,60,3,Optimal,1,1,0.0293
+unkorreliert,60,4,Optimal,1,1,0.0212
+unkorreliert,60,5,Optimal,1,1,0.0195
+unkorreliert,60,6,Optimal,1,1,0.0086
+unkorreliert,60,7,Optimal,1,1,0.0072
+unkorreliert,60,8,Optimal,1,1,0.0031
+unkorreliert,60,9,Optimal,1,1,0.0037
+unkorreliert,100,0,Optimal,1,1,0.0442
+unkorreliert,100,1,Optimal,1,1,0.0395
+unkorreliert,100,2,Optimal,1,1,0.0269
+unkorreliert,100,3,Optimal,1,1,0.0112
+unkorreliert,100,4,Optimal,1,1,0.0101
+unkorreliert,100,5,Optimal,1,1,0.0128
+unkorreliert,100,6,Optimal,1,1,0.0356
+unkorreliert,100,7,Optimal,1,1,0.0097
+unkorreliert,100,8,Optimal,1,1,0.0227
+unkorreliert,100,9,Optimal,1,1,0.0568
+stark,60,0,Optimal,1,1,0.0193
+stark,60,1,Optimal,1,1,0.0849
+stark,60,2,Optimal,1,1,0.0258
+stark,60,3,Optimal,89,1,0.0754
+stark,60,4,Optimal,1,1,0.0386
+stark,60,5,Optimal,1,1,0.0441
+stark,60,6,Optimal,107,1,0.0930
+stark,60,7,Optimal,10,1,0.0291
+stark,60,8,Optimal,1,1,0.0215
+stark,60,9,Optimal,1,1,0.0329
+stark,100,0,Optimal,1,1,0.0105
+stark,100,1,Optimal,1,1,0.0118
+stark,100,2,Optimal,1,1,0.0302
+stark,100,3,Optimal,1,1,0.0181
+stark,100,4,Optimal,1,1,0.0268
+stark,100,5,Optimal,1,1,0.0097
+stark,100,6,Optimal,1,1,0.0240
+stark,100,7,Optimal,1,1,0.0231
+stark,100,8,Optimal,1,1,0.0752
+stark,100,9,Optimal,1,1,0.0091
+invers_stark,60,0,Optimal,6054,1,0.8028
+invers_stark,60,1,Optimal,21,1,0.0406
+invers_stark,60,2,Time limit reached,35521,0,5.0061
+invers_stark,60,3,Optimal,1,1,0.0515
+invers_stark,60,4,Optimal,20727,1,2.6415
+invers_stark,60,5,Optimal,2936,1,0.5211
+invers_stark,60,6,Optimal,14794,1,1.8841
+invers_stark,60,7,Optimal,12352,1,1.9720
+invers_stark,60,8,Optimal,13362,1,1.6660
+invers_stark,60,9,Optimal,269,1,0.2763
+invers_stark,100,0,Time limit reached,8861,0,5.0006
+invers_stark,100,1,Time limit reached,27237,0,5.0019
+invers_stark,100,2,Optimal,3845,1,0.7002
+invers_stark,100,3,Optimal,1,1,0.0197
+invers_stark,100,4,Optimal,12731,1,1.8896
+invers_stark,100,5,Time limit reached,35254,0,5.0012
+invers_stark,100,6,Optimal,1,1,0.1195
+invers_stark,100,7,Optimal,2623,1,0.3684
+invers_stark,100,8,Time limit reached,40606,0,5.0063
+invers_stark,100,9,Optimal,1129,1,0.4999

@@ -1,0 +1,3 @@
+Selbsttest: 650 Prüfungen, 0 Fehler
+GESAMT: 700 Prüfungen, 0 Fehler (jeroslow: Selbsttest und Zeilenprüfung gegen DP, Meet-in-the-middle bzw. Löserstatus)
+Laufzeit 0.3 s

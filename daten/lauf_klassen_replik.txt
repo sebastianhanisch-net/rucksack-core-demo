@@ -1,0 +1,6 @@
+Selbsttest: 650 Prüfungen, 0 Fehler
+stark fertig
+invers_stark fertig
+fast_stark fertig
+GESAMT: 1370 Prüfungen, 0 Fehler (klassen: Selbsttest und Zeilenprüfung gegen DP, Meet-in-the-middle bzw. Löserstatus)
+Laufzeit 71.8 s
