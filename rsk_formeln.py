@@ -17,7 +17,7 @@ def annahmen_markdown(z: dict) -> str:
         f"Ein anderer Löser verhält sich anders: HiGHS löste die gemessenen stark korrelierten Instanzen (n = 60) im Median mit {E.zahl(hs['median'])} Knoten, "
         f"die invers stark korrelierten im Median mit {E.zahl(hi['median'])} Knoten ({hs['m']} Instanzen je Zelle, 5 Sekunden Grenze). „Schwer“ ist ein Paar aus Verfahren und Klasse. |\n"
         "| **Die Kernsuche ist die Tabellen-DP mit der einfachen Dantzig-Schranke.** | Kernverfahren mit Zustandslisten (Minknap, Combo) sind nicht gemessen; über sie sagt die Demo nichts. |\n"
-        "| **Die Instanzen sind erfundene Zufallsinstanzen aus sechs Klassen** nach Pisinger (aus Sekundärbeschreibungen nachgebaut). | "
+        "| **Die Instanzen sind erfundene Zufallsinstanzen aus sechs Klassen** nach Pisinger (2005); die Kapazität ist anders gewählt als dort. | "
         "Echte Daten und weitere Klassen der Literatur (etwa Spanner- und mehrfach stark korrelierte Instanzen) sind nicht gemessen. |\n"
         "| **Das Raster:** n = 20, 40, 60, 80, 100, 150 und Wertebereich R = 100, 1 000, 10 000 bei Kapazität 50 % der Gewichtssumme, Kapazität 25 und 75 % nur bei R = 1 000; "
         "je Zelle 40 Instanzen (Kernmessung 30, Teilsumme-Reiter 20, HiGHS 10). | "
@@ -68,10 +68,8 @@ Ausgewertet werden $2\cdot\bigl(\binom{n+1}{(n+1)/2} - 1\bigr) + 1$ Teilprobleme
 """
 
 LITERATUR_MARKDOWN = """
-**Literatur** (nicht im Volltext gelesen; Angaben aus Sekundärquellen, vor Veröffentlichung am Original zu prüfen):
-* D. Pisinger, „Where are the hard knapsack problems?“, Computers & Operations Research 32(9), 2005, S. 2271 bis 2284: die Instanzklassen (hier sechs aus Sekundärbeschreibungen nachgebaut).
-* E. Balas, E. Zemel, „An algorithm for large zero-one knapsack problems“, Operations Research 28(5), 1980, S. 1130 bis 1154: der Kern (core).
-* D. Pisinger, „Core problems in knapsack algorithms“, Operations Research 47(4), 1999, S. 570 bis 575: wachsende Kerne.
-* H. Kellerer, U. Pferschy, D. Pisinger, „Knapsack Problems“, Springer 2004: Lehrbuch (Definition des Kerns, Kapitel 5).
-* R. G. Jeroslow, „Trivial integer programs unsolvable by branch-and-bound“, Mathematical Programming 6, 1974, S. 105 bis 109: die Parität (hier nur als Beispielfamilie nachgerechnet).
+**Literatur** (die verlinkten Fassungen wurden gelesen):
+* D. Pisinger, „Where are the hard knapsack problems?“, Computers & Operations Research 32(9), 2005, S. 2271 bis 2284, gelesen in der Vorfassung als [DIKU-Bericht 03-08](https://di.ku.dk/forskning/Publikationer/tekniske_rapporter/tekniske-rapporter-2003/03-08.pdf): Instanzklassen und Kapazitätsregel. Die sechs Klassen hier folgen ihr, die Kapazität ist anders gewählt (dort h/(H+1) der Gewichtssumme mit H = 100 und h = Nummer der Instanz, hier f · Σw mit festem Anteil f).
+* S. Martello, D. Pisinger, P. Toth, „New trends in exact algorithms for the 0-1 knapsack problem“, [DIKU-Bericht 97-10](https://di.ku.dk/forskning/Publikationer/tekniske_rapporter/tekniske-rapporter-1997/97-10.pdf) (1997), Abschnitt 3: der Kern (core) nach E. Balas und E. Zemel (Operations Research 28(5), 1980; nicht selbst gelesen).
+* B. Krishnamoorthy, G. Pataki, „Column basis reduction and decomposable knapsack problems“, [arXiv:0807.1317](https://arxiv.org/abs/0807.1317), Beispiel 2: eine Vereinfachung der Paritätsinstanz von R. G. Jeroslow (Mathematical Programming 6, 1974; nicht selbst gelesen), hier als Beispielfamilie nachgerechnet.
 """

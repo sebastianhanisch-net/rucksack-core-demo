@@ -458,6 +458,11 @@ def test_app_nennt_die_voraussetzungen_der_absolutaussagen():
     assert "dieses einfache B&B" in t or "dieses Verfahren" in t
 
 
+def test_kernbotschaft_zaehlt_auch_die_zellen_offen_in_denen_nur_die_untergrenze_spart(z):
+    # offen sind die 15 unentschiedenen Zellen und die 2, in denen nur die letzte Runde allein (eine Untergrenze) spart
+    assert "ob eine inkrementelle Suche spart, ist in 17 von 32 Zellen offen" in T.kernbotschaft(z)
+
+
 def test_kernbotschaft_der_app_steht_wortgleich_in_der_readme(tab, z):
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
     assert T.kernbotschaft(z) in readme

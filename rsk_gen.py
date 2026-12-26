@@ -2,7 +2,7 @@
 
 Besitzer ist `rucksack-core-demo` (Stück 1); die Stücke 2 bis 5 kopieren diese Datei nur, soweit sie sie brauchen (als `<präfix>_gen.py`,
 gleiche Datei bis auf den Modulnamen der Zufallsquelle in der Importzeile und diese Kopfzeile).
-Die Klassen sind aus Sekundärbeschreibungen nachgebaut (Lesestufe S, vor Veröffentlichung am Original prüfen); alle Instanzen sind erfunden.
+Die Klassen sind an der Vorfassung DIKU-Bericht 03-08 geprüft; die Kapazitätsregel ist eine andere (dort h/(H+1) der Gewichtssumme, h = Nummer der Instanz). Alle Instanzen sind erfunden.
 
 Klassen (d = ⌊R/10⌋, Gewicht w in 1..R):
   unkorreliert  p unabhängig in 1..R             schwach       p in max(1, w − d) .. w + d

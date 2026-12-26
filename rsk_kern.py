@@ -3,7 +3,7 @@
 Zwei Maße (nie verwechseln):
 * **Fenster-Kern m\\***: Zahl der Gegenstände im kleinsten symmetrischen Fenster b−k..b+k, dessen exaktes Optimum (außerhalb auf die Rundungslösung festgelegt: davor alle 1,
   danach alle 0) dem Gesamtoptimum gleicht. Unabhängig davon, welches von mehreren Optima man wählt.
-* **Kern eines Optimums [a, b]**: a = erste Null, b = letzte Eins eines gewählten Optimums (Stufe G, gegen Kellerer u. a. Kap. 5 prüfen); hängt von der Wahl des Optimums ab.
+* **Kern eines Optimums [a, b]**: a = erste Null, b = letzte Eins eines gewählten Optimums (Festlegung dieser Demo; die Literatur bildet den Kern als Gegenstände um den Bruchgegenstand, vgl. Martello, Pisinger, Toth, DIKU-Bericht 97-10, Abschnitt 3); hängt von der Wahl des Optimums ab.
 
 Kernsuche: Fenster k = 2, 4, 8, … nacheinander exakt lösen (DP über die Kapazität), bis alle Festlegungen außerhalb durch die einfache Dantzig-Schranke bewiesen sind.
 Kosten in DP-Zellen (Fensterzahl · (Restkapazität + 1)); „Suche“ rechnet jede Runde neu, „letzte Runde“ ist die Untergrenze jeder inkrementellen Tabellen-DP.
